@@ -1,0 +1,50 @@
+{
+  "runId": "2026-11-29",
+  "date": "2026-11-29",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429)",
+      "costUsd": 0.000299
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Character.ai bankruptcy auctions 21 million users' private conversations\": pass (1 redispatch) | \"OpenAI countersues Apple, alleging unlawful pressure on vendors\": pass (1 redispatch) | \"Sakana AI CEO says homegrown models serve more than national security\": pass (1 redispatch) | \"Anthropic denies Claude is trained to sabotage work\": pass (1 redispatch) | \"Intel faced choice: give Trump 10% or face consequences\": pass (0 redispatch)",
+      "costUsd": 0.095804
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.223944
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: archivist-cardinal=9×3.32→29.85, cardinal-of-misrule=7×3.46→24.25, cardinal-of-doctrine=8×2.83→22.63, the-lich-cardinal=8×2.24→17.89, the-mendicant=6×2.65→15.87, the-vintner=5×3.00→15.00, cardinal-of-the-liberated-see=9×1.41→12.73",
+      "costUsd": 0.028048
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The scene places the Curia scribe at \"the Specola\" and has Silex and the Archivist-Cardinal physically receive and handle the same documents there, but Silex's established location is the Orbital See and the Archivist-Cardinal's is the Vast See. No travel, remote attendance, or scene transition reconciles this.; The event locations contradict both the prose and one another within what is presented as a continuous meeting. The scribe's return and the Archivist's response are recorded at \"the-vast-see,\" while the immediately following Silex-led deliberations are recorded at \"the-orbital-see,\" although the prose begins the exchange at the Specola and supplies no transition.; The tardigrade-cardinals are said to have asked for the distinction \"fourteen chapters running,\" but their established thread history says they were silent for eight chapters before returning in ch-083. They cannot have pressed the matter continuously for fourteen chapters.; House Babel is listed in \"appearances\" and as a participant in the Archivist-Cardinal event, although it does not appear in the scene. The prose only cites House Babel's earlier internal disputes, and its entity card places the House on the water-world. | continuity badger redispatch #2: The first event reverses the litigants: it calls this \"the shrine-throne's countersuit against the Open Door That Is Locked,\" but the prose says the shrine-throne sued first and \"the House had answered with a countersuit of its own.\"; The third-vote timing contradicts the prose. The chapter says, \"A date was set for it,\" while foreshadowing says the date is \"not yet fixed\" and the thread update says a third vote is merely \"being scheduled.\"; The foreshadowing resolution preserves the obsolete first-vote uncertainty, \"whether a second vote follows ... is left open,\" even though this chapter explicitly establishes that the second vote occurred and narrowly failed. Record the actual resolution of that promise inste",
+      "costUsd": 0.593887
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-11-29: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.941983
+}
