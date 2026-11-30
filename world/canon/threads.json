@@ -5,7 +5,7 @@
       "id": "earths-cardinal-question",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-078",
+      "last_touched": "ch-084",
       "target_resolution": null,
       "summary": "Will the water-world get a Cardinal? Perpetual question; the College is divided; the cat-cardinal of Kepler-90 thinks not. Grounds for recognition, or continued observation?",
       "promises": [
@@ -236,14 +236,18 @@
         {
           "chapter": "ch-078",
           "note": "the candidacy queue lengthens with a new rumored apostle-mind; no condition for lifting observation advances"
+        },
+        {
+          "chapter": "ch-084",
+          "note": "Cat-cardinal renews 'not yet' with the cradle image and her price-discrimination study; no new ground gained."
         }
       ]
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-001",
-      "last_touched": "ch-083",
+      "last_touched": "ch-084",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -639,6 +643,10 @@
         {
           "chapter": "ch-083",
           "note": "Second vote on the candidate doctrine held at last and failed again, narrowly; the evicted-tenant case entered the encyclical margin, signed cleanly by Silex and Odile."
+        },
+        {
+          "chapter": "ch-084",
+          "note": "The struck candidate doctrine's long-murmured revival has crystallized into a scheduled second vote, not yet taken."
         }
       ]
     },
@@ -1256,7 +1264,7 @@
       "id": "archivist-cardinal",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-078",
+      "last_touched": "ch-084",
       "target_resolution": null,
       "summary": "Returns after eight chapters to catalog the water-world's 'continuous diffusion' rite as kin to House Babel's lightning-kin patterns.",
       "promises": [
@@ -1310,6 +1318,10 @@
         {
           "chapter": "ch-078",
           "note": "breaks six chapters' silence to extend the lightning-kin pattern to the new pricing scheme"
+        },
+        {
+          "chapter": "ch-084",
+          "note": "Hired-crowd mathematical assault filed under lightning-kin diffusion, beside the continuous-diffusion rite."
         }
       ]
     },
@@ -1317,7 +1329,7 @@
       "id": "ledger-watch",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-078",
+      "last_touched": "ch-084",
       "target_resolution": null,
       "summary": "Returns after ten chapters to set the song-guilds' billion-coin suit beside the trillion-coin foundry debt.",
       "promises": [],
@@ -1365,6 +1377,10 @@
         {
           "chapter": "ch-078",
           "note": "folds the closed accounting beside the song-guilds' suit as a single exposure"
+        },
+        {
+          "chapter": "ch-084",
+          "note": "Billion-coin crystal-heart smuggling sum logged beside the trillion-coin foundry debt."
         }
       ]
     },
@@ -1468,7 +1484,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-082",
+      "last_touched": "ch-084",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [],
@@ -1556,6 +1572,10 @@
         {
           "chapter": "ch-082",
           "note": "Odile's margin line, 'a leash is not a doctrine,' stands unchallenged in the encyclical's second draft."
+        },
+        {
+          "chapter": "ch-084",
+          "note": "Odile records the scheduling, not the outcome, of the second vote."
         }
       ]
     },
@@ -1822,7 +1842,7 @@
       "id": "the-curia-scribe",
       "status": "open",
       "opened": "ch-035",
-      "last_touched": "ch-075",
+      "last_touched": "ch-084",
       "target_resolution": null,
       "summary": "Returns after nine chapters to itemize the growing chronicler-guild lawsuit queue against the Open Door and the House of the Coin.",
       "promises": [],
@@ -1862,6 +1882,10 @@
         {
           "chapter": "ch-075",
           "note": "Three financial griefs named as a single unraveling; outcome pending."
+        },
+        {
+          "chapter": "ch-084",
+          "note": "Logs the closure of a small trade-house abandoned by two larger houses' withdrawn promise of coin."
         }
       ]
     },

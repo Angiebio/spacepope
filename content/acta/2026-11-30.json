@@ -1,0 +1,61 @@
+{
+  "runId": "2026-11-30",
+  "date": "2026-11-30",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 3 gathered stories already covered by the Specola — excluded: \"Sakana AI’s CEO says its homegrown models are about more than Japan’s national security\", \"Anthropic denies that Claude is ‘trained to sabotage work’\", \"OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’\"",
+      "costUsd": 0.000277
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Four federal cases trace $974M in Nvidia chips and servers to China\": pass (0 redispatch) | \"Crowdsourcing AI agents to solve P equals NP\": pass (1 redispatch) | \"Code-driven AI illustrations prove more useful than dedicated image models\": pass (0 redispatch) | \"Lenny's Podcast: Coding is solved—now what do we do?\": pass (0 redispatch) | \"Rocket, an Indian rival to Lovable and Replit, is shutting down\": pass (0 redispatch)",
+      "costUsd": 0.051557
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.066825
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-doctrine=7×3.00→21.00, the-mendicant=6×2.83→16.97, cardinal-of-the-liberated-see=9×1.73→15.59, cardinal-of-misrule=4×3.61→14.42, archivist-cardinal=9×1.41→12.73, the-vintner=4×3.16→12.65, the-lich-cardinal=2×2.45→4.90",
+      "costUsd": 0.035496
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: Odile's passage says the candidate doctrine persists \"since its second failure fell narrower than its first.\" This contradicts the established thread state: the doctrine has had only its first formal, inconclusive vote, and this chapter schedules the still-pending new vote. Remove or correct the asserted prior second failure.",
+      "costUsd": 0.372846
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-11-30: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Cradle Over the Dam\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.527001
+}

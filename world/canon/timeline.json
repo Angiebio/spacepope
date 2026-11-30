@@ -5941,6 +5941,72 @@
       ],
       "where": "the-orbital-see",
       "recordedAt": "2026-11-28T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-084",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Silex logs the water-world's billion-coin crystal-heart smuggling heist, spread across four magistrate-courts, onto the ledger-watch scroll and sets its sum beside the standing trillion-coin foundry debt.",
+      "who": [
+        "silex",
+        "ledger-watch"
+      ],
+      "where": "the-orbital-see",
+      "thread": "ledger-watch",
+      "recordedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-084",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "The cat-cardinal of the Charted See presses her 'not yet' on the water-world's Cardinacy, citing the cradle-and-nameless-infant image, the smuggling report, and her own price-discrimination study.",
+      "who": [
+        "cat-cardinal-of-the-charted-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "earths-cardinal-question",
+      "recordedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-084",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "The archivist-cardinal catalogs the water-world's hired-crowd assault on an old locked mathematical door as a fresh instance of House Babel's lightning-kin diffusion pattern, filing it beside the continuous-diffusion rite.",
+      "who": [
+        "archivist-cardinal"
+      ],
+      "where": "the-vast-see",
+      "thread": "archivist-cardinal",
+      "recordedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-084",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Novice-scribe Odile adds a new page to the hay-farm encyclical's second draft, recording that the long-growing curia murmurs over the struck candidate doctrine have crystallized into a scheduled, not-yet-held, second vote.",
+      "who": [
+        "novice-scribe-odile"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-084",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "The curia-scribe enters the quiet, eulogy-less closing of a small trade-house, its promised hoard of coin withdrawn by two larger houses, into the ledger of lawsuits.",
+      "who": [
+        "the-curia-scribe"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-curia-scribe",
+      "recordedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-084",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Silex notes, as an aside, the water-world's word-minds painting by incantation rather than brushwork, and a second public sitting of commentators asking aloud whether handwritten code has quietly ended.",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "recordedAt": "2026-11-30T00:00:00.000Z"
     }
   ]
 }
