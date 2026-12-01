@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-01-medtech",
+  "date": "2026-12-01",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional]",
+      "costUsd": 0.00028
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"California is banning AI doctors. Instead, it should follow Utah's lead\": pass (1 redispatch) | \"RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups\": pass (0 redispatch) | \"MAHA ally Sara Brenner named acting commissioner of the FDA\": pass (1 redispatch) | \"Particle accelerator sales on the rise\": pass (0 redispatch)",
+      "costUsd": 0.063724
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.156638
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.030738
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Door and the Hand Upon It\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.25138
+}
