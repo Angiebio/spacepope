@@ -1,0 +1,50 @@
+{
+  "runId": "2026-12-01",
+  "date": "2026-12-01",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\", \"Rocket, an Indian rival to Lovable and Replit, is shutting down\"",
+      "costUsd": 0.000614
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"We Must Pace the Frontier, Part 2\": pass (1 redispatch) | \"CrowdGPT, a collaboratively trained AI\": pass (0 redispatch) | \"GPT-6 Astra sabotages AI safety efforts\": pass (0 redispatch) | \"Anthropic delays next AI model as Amodei calls for laws to slow the frontier\": pass (0 redispatch) | \"OpenAI echoes Anthropic's call to pace AI, minus the details\": pass (0 redispatch)",
+      "costUsd": 0.058528
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.155109
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-misrule=7×3.74→26.19, the-lich-cardinal=8×2.65→21.17, the-mendicant=6×3.00→18.00, the-vintner=5×3.32→16.58, cardinal-of-the-liberated-see=8×2.00→16.00, archivist-cardinal=8×1.73→13.86, cardinal-of-doctrine=8×1.41→11.31",
+      "costUsd": 0.033837
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "chapter hit the fiction firewall (attempt 1): The phrase 'machine-cardinal of the Silicon See' constitutes an indirect identification of a real-world entity (Silicon Valley) which is not permitted under the dictionary's sanctioned vocabulary for in-universe locations. | continuity badger redispatch #1: The machine-cardinal is said to have \"broke a silence of nine chapters,\" but its open thread records an appearance in ch-079. At ch-085 it has been absent only ch-080 through ch-084, five chapters.; The courier-moth is likewise described as \"nine chapters silent\" and returning after \"nine chapters silent,\" though its open thread records it last appeared in ch-079. Its absence before ch-085 is five chapters, not nine.; The Curia's murmurs about the struck soul-doctrine are said to have been \"smoldering now for twenty-four chapters.\" The established promise places those murmurs in ch-072, only thirteen chapters before ch-085.; The state update adds a named entity, \"the Unroofed Mind,\" although the prose expressly says of this new mind, \"no name attached beyond the page itself.\" Either preserve its anonymity in state or establish that this is a Chronicle designation rather than an attached name.; The prose exceeds the binding em-dash limit. It uses em dashes repeatedly, including \"homilies, Silex had learned across ten thousand years of these, are best read,\" \"not on the baron, not on the House,\" and \"the way one logs any small fire.\" Reduce to at most one or two where commas cannot serve. | continuity badger redispatch #2: The courier-moth is said to return after \"five chapters absent\". Its open-thread record says that in ch-079 Silex had already logged its ninth absent chapter; with no intervening appearance recorded, it cannot have been absent only five chapters at ch-085.; \"newly-grown-performer\" is listed in \"appearances,\" but the corresponding event explicitly says the performer is \"Referenced only as a point of comparison\" and \"not seen on-page directly.\" Remove t",
+      "costUsd": 0.662751
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-01: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.910839
+}
