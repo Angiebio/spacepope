@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-02-medtech",
+  "date": "2026-12-02",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA\", \"STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups\"",
+      "costUsd": 0.000277
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"FDA’s approach to regulating generative AI in radiology remains an open question\": pass (1 redispatch) | \"Opinion: Medical AI benchmarks are a mess. Here’s what should change\": pass (1 redispatch) | \"Can an mRNA cancer vaccine cure a form of NSCLC? Researchers are putting it to a test\": pass (0 redispatch) | \"Shionogi to buy out antifungal partner F2G for up to $1.55B\": pass (0 redispatch)",
+      "costUsd": 0.056305
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.078127
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.034735
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Four Charts at the Foot of One Bed\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.169444
+}
