@@ -1,0 +1,63 @@
+{
+  "runId": "2026-12-02",
+  "date": "2026-12-02",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 3 gathered stories already covered by the Specola — excluded: \"Code-driven AI illustrations are more useful than images from image models\", \"The unfolding Jensen Huang scandal: a timeline\", \"OpenAI echoes Anthropic’s call to pace AI, minus the details\"",
+      "costUsd": 0.000348
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\": pass (0 redispatch) | \"Bankrupt Character.AI poised to sell user data for $10M to anonymous bidder\": pass (0 redispatch) | \"Michael Levin's 'Platonic Space Hypothesis' aims to explain emergent behavior\": pass (0 redispatch) | \"Nvidia tightens chip controls with new hires and tracking requirements\": pass (2 redispatch) | \"CellGemma: Predicting cell responses to help accelerate cancer research\": pass (2 redispatch)",
+      "costUsd": 0.100749
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.248076
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-lich-cardinal=9×2.83→25.46, the-vintner=7×3.46→24.25, cardinal-of-the-liberated-see=9×2.24→20.12, the-mendicant=6×3.16→18.97, archivist-cardinal=8×2.00→16.00, cardinal-of-doctrine=8×1.73→13.86, cardinal-of-misrule=4×1.41→5.66",
+      "costUsd": 0.025424
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: The update marks the Silicon See objection as resolved in \"foreshadowingResolved\" and says the College has \"formally weighed\" it. The prose only has Silex consider the objection and the machine-cardinal cast a vote for a hearing, explicitly insisting, \"Not a ruling ... a hearing.\" The promised College weighing has not occurred and must remain open or escalated.; The closing queue action is performed by \"curia-scribe\" in appearances and the event's \"who\" field, matching that entity card's ledger-tallying role, but the thread update advances the distinct \"the-curia-scribe\" entity and thread. The update conflates two separately keyed canonical characters; align the actor and advanced thread, or establish that they are aliases.",
+      "costUsd": 0.369371
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "threadUpdate for unknown thread \"curia-scribe\" — created as new thread",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-02: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Patterns That Lie\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.743968
+}

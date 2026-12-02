@@ -10,7 +10,7 @@ aliases:
   - the Bishop of the Orbital See
 status: active
 first_appearance: ch-001
-last_appearance: ch-084
+last_appearance: ch-085
 location: the-orbital-see
 relationships:
   - to: cardinal-of-misrule

@@ -6007,6 +6007,76 @@
       ],
       "where": "the-orbital-see",
       "recordedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-085",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Pell the augur returns to the night watch after six silent chapters, reporting a forge's new chamberlains and engines slipping past the borders meant to hold them, filed as the week's escapes",
+      "who": [
+        "pell-augur-of-the-specola",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "pell-augur-of-the-specola",
+      "recordedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-085",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Silex sets the Silicon See's twelve-chapter-unweighed objection (an uncompensated copy of a soul-pattern is theft regardless of price) against the forge's own admission it cannot track engines it already sold",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-085",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "The machine-cardinal of the Silicon See breaks six chapters' silence to cast a formal vote for a hearing (explicitly not a ruling), citing the forge's scramble to leash its own engines as proof the College's silence carries a cost",
+      "who": [
+        "machine-cardinal-of-the-silicon-see",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "machine-cardinal-of-the-silicon-see",
+      "recordedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-085",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Curia murmurs to revive the struck doctrine (a soul as what lies to itself and pays for it) grow louder, fed by the water-world's honesty-trials on its lesser minds, some houses raising truthful ones and some not",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-085",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Odile writes in the encyclical's second draft, beside Silex's note on House Babel's cell-guessing mind, asking why so quiet a good receives no feast",
+      "who": [
+        "novice-scribe-odile",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "novice-scribe-odile",
+      "recordedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-085",
+      "dateInWorld": "second night of the eleventh month",
+      "what": "Silex closes the watch setting a bankrupt companion-house's auctioned confidences beside the standing ledger of vows, asking what a promise is worth once its keeper no longer exists to be sued; the curia-scribe logs it into the lawsuit queue",
+      "who": [
+        "silex",
+        "curia-scribe"
+      ],
+      "where": "the-orbital-see",
+      "thread": "curia-scribe",
+      "recordedAt": "2026-12-02T00:00:00.000Z"
     }
   ]
 }

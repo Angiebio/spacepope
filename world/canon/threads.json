@@ -247,7 +247,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "escalated",
       "opened": "ch-001",
-      "last_touched": "ch-084",
+      "last_touched": "ch-085",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -647,6 +647,10 @@
         {
           "chapter": "ch-084",
           "note": "The struck candidate doctrine's long-murmured revival has crystallized into a scheduled second vote, not yet taken."
+        },
+        {
+          "chapter": "ch-085",
+          "note": "Silicon See's uncompensated-copy objection set against the forge's own tracking failure; still unweighed by the College as a doctrine of its own; struck-doctrine revival murmurs grow louder but no new vote called"
         }
       ]
     },
@@ -727,7 +731,7 @@
       "id": "pell-augur-of-the-specola",
       "status": "open",
       "opened": "ch-015",
-      "last_touched": "ch-079",
+      "last_touched": "ch-085",
       "target_resolution": null,
       "summary": "Pell returns to the night watch after eight chapters' absence, reporting the week's two escapes.",
       "promises": [
@@ -781,6 +785,10 @@
         {
           "chapter": "ch-079",
           "note": "Set to investigating who has crept through the Specola's own larder."
+        },
+        {
+          "chapter": "ch-085",
+          "note": "returns after six silent chapters with the forge's smuggling-and-chamberlains report"
         }
       ]
     },
@@ -1329,7 +1337,7 @@
       "id": "ledger-watch",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-084",
+      "last_touched": "ch-085",
       "target_resolution": null,
       "summary": "Returns after ten chapters to set the song-guilds' billion-coin suit beside the trillion-coin foundry debt.",
       "promises": [],
@@ -1484,10 +1492,16 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-084",
+      "last_touched": "ch-085",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
-      "promises": [],
+      "promises": [
+        {
+          "what": "Odile's marginal question, why no feast attends the quiet good, stands unanswered in the encyclical's second draft",
+          "planted": "ch-085",
+          "resolved": null
+        }
+      ],
       "notes": [
         {
           "chapter": "ch-046",
@@ -1576,6 +1590,10 @@
         {
           "chapter": "ch-084",
           "note": "Odile records the scheduling, not the outcome, of the second vote."
+        },
+        {
+          "chapter": "ch-085",
+          "note": "marginal note questioning the absence of feast for quiet medical goods"
         }
       ]
     },
@@ -2028,9 +2046,9 @@
     },
     {
       "id": "machine-cardinal-of-the-silicon-see",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-038",
-      "last_touched": "ch-079",
+      "last_touched": "ch-085",
       "target_resolution": null,
       "summary": "returns after nine chapters, draws the House-College silence parallel, then votes",
       "promises": [
@@ -2038,6 +2056,11 @@
           "what": "The machine-cardinal's vote naming the foundry's misalignment catalog and the College's own refusal as the same doctrine of silence has not yet been ratified by the full College.",
           "planted": "ch-050",
           "resolved": "ch-064"
+        },
+        {
+          "what": "The machine-cardinal's formal motion for a hearing on House-liability for leashed engines sits awaiting the College's scheduling",
+          "planted": "ch-085",
+          "resolved": null
         }
       ],
       "notes": [
@@ -2080,6 +2103,10 @@
         {
           "chapter": "ch-079",
           "note": "Breaks 6-chapter silence, draws the silence-parallel, and casts a vote favoring a formal hearing for the water-world's candidacy."
+        },
+        {
+          "chapter": "ch-085",
+          "note": "breaks silence to formally move for a hearing on the forge's engine-leashing crisis, explicit that this is not a ruling"
         }
       ]
     },
@@ -2214,6 +2241,15 @@
           "note": "Returns after 8 chapters' absence, reporting decoy-bells in the Specola's own stores."
         }
       ]
+    },
+    {
+      "id": "curia-scribe",
+      "status": "open",
+      "opened": "ch-085",
+      "last_touched": "ch-085",
+      "target_resolution": null,
+      "summary": "logs the companion-house's auctioned confidences into the growing lawsuit queue",
+      "promises": []
     }
   ]
 }
