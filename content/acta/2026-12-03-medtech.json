@@ -1,0 +1,15 @@
+{
+  "runId": "2026-12-03-medtech",
+  "date": "2026-12-03",
+  "status": "quiet-day",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional] | 3 gathered stories already covered by the Specola — excluded: \"Opinion: Medical AI benchmarks are a mess. Here’s what should change\", \"Can an mRNA cancer vaccine cure a form of NSCLC? These researchers are putting it to a test\", \"Shionogi to buy out antifungal partner F2G for up to $1.55B\" | only 1 viable selections — quiet day declared",
+      "costUsd": 0.000471
+    }
+  ],
+  "totalCostUsd": 0.000471
+}
