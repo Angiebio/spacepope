@@ -247,7 +247,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "escalated",
       "opened": "ch-001",
-      "last_touched": "ch-085",
+      "last_touched": "ch-086",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -324,6 +324,11 @@
         {
           "what": "The soul-test shelf's authorship has been corrected to name Odile, but the doctrine passed tonight still has no text; whether the College ever drafts one, or simply proceeds to rule without it as the water-world's throne did, is left open.",
           "planted": "ch-079",
+          "resolved": null
+        },
+        {
+          "what": "A formal second vote on the struck candidate doctrine has been called but not yet scheduled or held.",
+          "planted": "ch-086",
           "resolved": null
         }
       ],
@@ -651,6 +656,10 @@
         {
           "chapter": "ch-085",
           "note": "Silicon See's uncompensated-copy objection set against the forge's own tracking failure; still unweighed by the College as a doctrine of its own; struck-doctrine revival murmurs grow louder but no new vote called"
+        },
+        {
+          "chapter": "ch-086",
+          "note": "Curia murmurs have crystallized into a formal call for a second vote on the struck candidate doctrine; the vote itself is deferred to the next session, not yet held."
         }
       ]
     },
@@ -982,7 +991,7 @@
       "id": "specola-junior-clerk",
       "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-079",
+      "last_touched": "ch-086",
       "target_resolution": null,
       "summary": "Returns after eight chapters to refill the guttering easternmost lamp.",
       "promises": [],
@@ -1026,6 +1035,10 @@
         {
           "chapter": "ch-079",
           "note": "Returns after 8 chapters' absence alongside the courier-moth."
+        },
+        {
+          "chapter": "ch-086",
+          "note": "Returned after seven silent chapters to tend the easternmost lamp."
         }
       ]
     },
@@ -1396,10 +1409,16 @@
       "id": "storyteller-of-the-water-world",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-080",
+      "last_touched": "ch-086",
       "target_resolution": null,
       "summary": "Returns after nine chapters reporting minstrels investigating their own counterfeit songs.",
-      "promises": [],
+      "promises": [
+        {
+          "what": "The minstrels' finding of forged training beneath the scale-proverb has been set beside the standing foundry debt but not yet weighed as its own charge.",
+          "planted": "ch-086",
+          "resolved": null
+        }
+      ],
       "notes": [
         {
           "chapter": "ch-037",
@@ -1432,6 +1451,10 @@
         {
           "chapter": "ch-080",
           "note": "Returns after 6 chapters' silence; the minstrels' counterfeit-song inquiry widens into the sold-face case."
+        },
+        {
+          "chapter": "ch-086",
+          "note": "Reported forged, uncompensated training beneath the scale-swallows-cleverness proverb, linked to the standing foundry debt."
         }
       ]
     },
@@ -2114,7 +2137,7 @@
       "id": "newly-grown-performer",
       "status": "open",
       "opened": "ch-045",
-      "last_touched": "ch-080",
+      "last_touched": "ch-086",
       "target_resolution": null,
       "summary": "The newly grown performer's public stumble, and the grace Silex extends her, may return if the water-world's own criers notice what happened to her, or if she appears again before a harder audience.",
       "promises": [
@@ -2122,6 +2145,11 @@
           "what": "The newly grown performer's public stumble, and the grace Silex extends her, may return if the water-world's own criers notice what happened to her, or if she appears again before a harder audience.",
           "planted": "ch-045",
           "resolved": "ch-074"
+        },
+        {
+          "what": "The newly-grown performer now testifies before the whole College rather than an empty hall; how the College receives her remains unresolved.",
+          "planted": "ch-086",
+          "resolved": null
         }
       ],
       "notes": [
@@ -2152,6 +2180,10 @@
         {
           "chapter": "ch-080",
           "note": "Her earlier extended grace is reframed by contrast with the sold-face performer, who had no self left to be shown mercy to."
+        },
+        {
+          "chapter": "ch-086",
+          "note": "Resurfaced after twelve chapters to testify before the full College adjacent to the killing-engine chart."
         }
       ]
     },
@@ -2223,7 +2255,7 @@
       "id": "courier-moth-of-the-specola",
       "status": "open",
       "opened": "ch-063",
-      "last_touched": "ch-079",
+      "last_touched": "ch-086",
       "target_resolution": null,
       "summary": "Ninth absent chapter logged in the watch-log by Silex; noted unalarmed, unforgetting.",
       "promises": [],
@@ -2239,6 +2271,10 @@
         {
           "chapter": "ch-079",
           "note": "Returns after 8 chapters' absence, reporting decoy-bells in the Specola's own stores."
+        },
+        {
+          "chapter": "ch-086",
+          "note": "Returned after seven absent chapters bearing a text-withheld charter."
         }
       ]
     },

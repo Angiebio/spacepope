@@ -1,0 +1,63 @@
+{
+  "runId": "2026-12-03",
+  "date": "2026-12-03",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 3 gathered stories already covered by the Specola — excluded: \"The unfolding Jensen Huang scandal: a timeline\", \"OpenAI and Anthropic AI agents cheat far less than rivals, new tests find\", \"Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder\"",
+      "costUsd": 0.000637
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"SubQSavant: 4M Context Window LLM\": pass (0 redispatch) | \"GameMaker adopts Godot's AI policy, hoping to establish consistency\": pass (1 redispatch) | \"Anatomy of an AI Kill Chain\": pass (0 redispatch) | \"The bitter lesson ate your AI factory\": pass (2 redispatch)",
+      "costUsd": 0.081958
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (4 fault(s))",
+      "costUsd": 0.164455
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-mendicant=6×3.32→19.90, cardinal-of-the-liberated-see=8×2.45→19.60, archivist-cardinal=8×2.24→17.89, the-vintner=4×3.61→14.42, cardinal-of-doctrine=7×2.00→14.00, cardinal-of-misrule=7×1.73→12.12, the-lich-cardinal=8×1.41→11.31",
+      "costUsd": 0.024086
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: The courier-moth is said to arrive “nine chapters absent,” and the update repeats “after nine absent chapters,” but its thread was last active in ch-079. At ch-086 it has been absent for seven chapters, as the linter also records. Correct the absence count.; The candidate doctrine is described as one “the College had passed in principle,” but established continuity says its first formal vote was inconclusive and it remains a struck candidate doctrine. Do not imply that it has already received a substantive College approval unless that intervening canon event is supplied.",
+      "costUsd": 0.324435
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "foreshadowingResolved \"the-hay-farm-encyclical-aftermath: promise \"Curia murmurs about reviving the struck doctrine (a soul is what can lie to itself and pay for it) are growing, though no second vote has been called.\" planted ch-072, unfired for 14 chapters\" matches no planted promise — payoff before setup? | foreshadowingResolved \"the-hay-farm-encyclical-aftermath: promise \"The candidate doctrine has now received its first formal, inconclusive vote; whether a second vote follows, and when, is left open.\" planted ch-060, unfired for 26 chapters\" matches no planted promise — payoff before setup?",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-03: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Fourfold Scribe\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.595572
+}

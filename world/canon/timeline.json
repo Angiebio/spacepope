@@ -6077,6 +6077,75 @@
       "where": "the-orbital-see",
       "thread": "curia-scribe",
       "recordedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-086",
+      "dateInWorld": "Third night of the eleventh month",
+      "what": "Silex logs the trading-post rumor of the Fourfold Scribe, a mind claimed to hold four million words of memory at once, filing it under the Specola's standing skepticism toward unwitnessed claims.",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "recordedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-086",
+      "dateInWorld": "Third night of the eleventh month",
+      "what": "The specola-junior-clerk returns after seven silent chapters to refill the guttering easternmost lamp; Silex notes the flame is the only witness the Fourfold Scribe will get tonight.",
+      "who": [
+        "silex",
+        "specola-junior-clerk"
+      ],
+      "where": "the-orbital-see",
+      "thread": "specola-junior-clerk",
+      "recordedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-086",
+      "dateInWorld": "Third night of the eleventh month",
+      "what": "The courier-moth returns after seven absent chapters bearing the two engine-smith guildhalls' joined charter with its text withheld; Silex remarks the water-world has learned to agree to agreements it has not written.",
+      "who": [
+        "silex",
+        "courier-moth-of-the-specola"
+      ],
+      "where": "the-orbital-see",
+      "thread": "courier-moth-of-the-specola",
+      "recordedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-086",
+      "dateInWorld": "Third night of the eleventh month",
+      "what": "Curia murmurs over the struck candidate doctrine crystallize into a formal call for a second vote; the vote itself is deferred to the next session, and Silex is careful to distinguish the call from any substantive approval.",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-086",
+      "dateInWorld": "Third night of the eleventh month",
+      "what": "The storyteller returns after six silent chapters reporting the minstrels' inquiry into counterfeit songs uncovered forged, uncompensated training beneath the week's scale-swallows-cleverness proverb; Silex sets the finding beside the standing foundry debt.",
+      "who": [
+        "silex",
+        "storyteller-of-the-water-world"
+      ],
+      "where": "the-orbital-see",
+      "thread": "storyteller-of-the-water-world",
+      "recordedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-086",
+      "dateInWorld": "Third night of the eleventh month",
+      "what": "The newly-grown performer resurfaces after twelve chapters to testify adjacent to the killing-engine chart before the whole College; Silex extends the same grace once more, now witnessed rather than given in private.",
+      "who": [
+        "silex",
+        "newly-grown-performer"
+      ],
+      "where": "the-orbital-see",
+      "thread": "newly-grown-performer",
+      "recordedAt": "2026-12-03T00:00:00.000Z"
     }
   ]
 }
