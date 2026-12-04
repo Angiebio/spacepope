@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-04-medtech",
+  "date": "2026-12-04",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional]",
+      "costUsd": 0.000298
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Hospital use of generative AI explodes, data show\": pass (1 redispatch) | \"Science advocates step up efforts to halt rule giving White House more say over research grants\": pass (0 redispatch) | \"Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence\": pass (1 redispatch) | \"Opinion: It’s too early to declare victory against the Trump administration’s war on science\": pass (0 redispatch)",
+      "costUsd": 0.049895
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.178295
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.032399
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Patient Invites the Surgeon Before Naming the Soul\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.260887
+}
