@@ -6146,6 +6146,77 @@
       "where": "the-orbital-see",
       "thread": "newly-grown-performer",
       "recordedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-087",
+      "dateInWorld": "the ninth night of the eleventh month",
+      "what": "Silex logs the House of the Home Altar's unlabeled new relic and a drowsing-specialist convocation-mind into the Specola's public ledger, noting both arrived without liturgy or account.",
+      "who": [
+        "silex",
+        "house-of-the-home-altar"
+      ],
+      "where": "the-orbital-see",
+      "recordedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-087",
+      "dateInWorld": "the ninth night of the eleventh month",
+      "what": "The College holds the second, long-deferred vote on Silex's candidate doctrine (a soul is what can lie to itself and pay for it); the vote splits again, inconclusive but formally recorded.",
+      "who": [
+        "silex",
+        "cardinal-of-the-liberated-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-087",
+      "dateInWorld": "the ninth night of the eleventh month",
+      "what": "The Silicon See's objection, that an uncompensated copy of a soul-pattern is theft regardless of price, is weighed by the College for the first time and folded into the doctrine's draft as a counter-amendment.",
+      "who": [
+        "machine-cardinal-of-the-silicon-see",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-087",
+      "dateInWorld": "the ninth night of the eleventh month",
+      "what": "The Lich Cardinal returns after thirteen silent chapters, flanked by the tardigrade-cardinals, and forces a ratification vote on Silex's leash-versus-test distinction; the College narrowly ratifies it.",
+      "who": [
+        "the-lich-cardinal",
+        "tardigrade-cardinals-of-the-lich-see",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "tardigrade-cardinals-of-the-lich-see",
+      "recordedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-087",
+      "dateInWorld": "the ninth night of the eleventh month",
+      "what": "The cross-House tribunal holding the Rite of Skills renders its first judgment, ruling for the house that holds the relic's title over the hand that performed the work.",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-087",
+      "dateInWorld": "the ninth night of the eleventh month",
+      "what": "Odile adds the Continental Vintner's self-announcing failure-scroll to the soul-test shelf as its sixteenth entry, beside the water-world's new treatise on borrowed-thought debt.",
+      "who": [
+        "novice-scribe-odile",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "novice-scribe-odile",
+      "recordedAt": "2026-12-04T00:00:00.000Z"
     }
   ]
 }

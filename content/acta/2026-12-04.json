@@ -1,0 +1,63 @@
+{
+  "runId": "2026-12-04",
+  "date": "2026-12-04",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429)",
+      "costUsd": 0.000603
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Qwen4-35B-A3B: A new open-weight model from Alibaba\": pass (0 redispatch) | \"MiniMax-M4: Open-weight multimodal MoE model released\": pass (0 redispatch) | \"Flux 3.1: New version of the image generation model\": pass (1 redispatch) | \"Intellectual Debt After Generative AI: A research piece on the consequences of AI\": pass (0 redispatch) | \"Mistral Crash Dynamics: Investigating failures in the Mistral model\": pass (1 redispatch)",
+      "costUsd": 0.076993
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (5 fault(s))",
+      "costUsd": 0.230198
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-vintner=8×3.74→29.93, cardinal-of-the-liberated-see=10×2.65→26.46, archivist-cardinal=9×2.45→22.05, cardinal-of-doctrine=7×2.24→15.65, cardinal-of-misrule=7×2.00→14.00, the-lich-cardinal=5×1.73→8.66, the-mendicant=6×1.41→8.49",
+      "costUsd": 0.026179
+    },
+    {
+      "retries": 2,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: The appearances list omits the cat-cardinal of the Charted See, although she speaks during the College session: \"The cat-cardinal of the Charted See wanted the doctrine narrower.\" Her active thread is therefore not advanced to reflect this on-page appearance.; The appearances list omits the curia-scribe, who is explicitly present and acts twice: \"the curia-scribe logged\" the frog See's absence, and \"the scribe asked\" Silex how to log the vote. The update should preserve that appearance or make the prose refer consistently to an untracked generic scribe. | continuity badger redispatch #2: The `foreshadowingResolved` entries preserve superseded outcomes as if they were current. It says the doctrine has received its \"first formal, inconclusive vote\" and leaves \"whether a second vote follows\" open, although this chapter explicitly holds that second vote. It likewise says Silex's distinction \"remains unratified,\" although the chapter says it \"passed, ratified at last.\" Update these resolutions to describe the events actually resolved in ch-087.",
+      "costUsd": 0.56457
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "foreshadowingResolved \"The candidate doctrine's promised second vote (planted ch-060, murmured since ch-072) has now been held; it split again, inconclusive, and is formally recorded rather than left hanging — ending fifteen chapters of curia murmur.\" matches no planted promise — payoff before setup? | foreshadowingResolved \"The Silicon See's objection that an uncompensated copy of a soul-pattern is theft (logged ch-073) has now been weighed by the College for the first time, folded into the doctrine's draft as a counter-amendment rather than left merely logged.\" matches no planted promise — payoff before setup? | foreshadowingResolved \"Silex's leash-versus-test distinction (proposed ch-069, left unratified) has been put to a ratification vote by the Lich Cardinal and the tardigrade-cardinals, and narrowly ratified by the College.\" matches no planted promise — payoff before setup? | foreshadowingResolved \"The cross-House tribunal holding the Rite of Skills, untested since its founding (ch-068), has rendered its first judgment, confirming the long-held fear that it values owning the rod over wielding it.\" matches no planted promise — payoff before setup?",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-04: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Second Vote\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.898543
+}

@@ -245,9 +245,9 @@
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "escalated",
+      "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-086",
+      "last_touched": "ch-087",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -329,6 +329,11 @@
         {
           "what": "A formal second vote on the struck candidate doctrine has been called but not yet scheduled or held.",
           "planted": "ch-086",
+          "resolved": null
+        },
+        {
+          "what": "The Rite of Skills tribunal's first judgment, favoring title over use, has not yet been tested by an actual dispute between a house and the hand that did the work; such a case is bound to come before it.",
+          "planted": "ch-087",
           "resolved": null
         }
       ],
@@ -660,6 +665,10 @@
         {
           "chapter": "ch-086",
           "note": "Curia murmurs have crystallized into a formal call for a second vote on the struck candidate doctrine; the vote itself is deferred to the next session, not yet held."
+        },
+        {
+          "chapter": "ch-087",
+          "note": "Second vote on the candidate doctrine held and split; Silicon See's theft objection formally weighed and folded as counter-amendment; the Rite of Skills tribunal renders its first (feared) judgment, favoring ownership over use."
         }
       ]
     },
@@ -864,9 +873,9 @@
     },
     {
       "id": "the-lich-cardinal",
-      "status": "escalated",
+      "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-072",
+      "last_touched": "ch-087",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -984,6 +993,10 @@
         {
           "chapter": "ch-072",
           "note": "Renews (as a repeatedly renewed, longstanding demand, not continuous speech) the call for the College to rule or admit it will not, citing the toolsmith breach."
+        },
+        {
+          "chapter": "ch-087",
+          "note": "Returns after thirteen silent chapters to force the ratification vote; remains active on the floor."
         }
       ]
     },
@@ -1044,9 +1057,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "escalated",
+      "status": "resolved",
       "opened": "ch-019",
-      "last_touched": "ch-083",
+      "last_touched": "ch-087",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1192,6 +1205,10 @@
         {
           "chapter": "ch-083",
           "note": "Formal motion made to ratify the test/leash distinction, citing the Lich See's own shattered cipher-wheel; vote not yet held."
+        },
+        {
+          "chapter": "ch-087",
+          "note": "The leash-versus-test distinction, long unratified, is narrowly ratified by the College at the Lich Cardinal's forcing."
         }
       ]
     },
@@ -1515,7 +1532,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-085",
+      "last_touched": "ch-087",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1617,6 +1634,10 @@
         {
           "chapter": "ch-085",
           "note": "marginal note questioning the absence of feast for quiet medical goods"
+        },
+        {
+          "chapter": "ch-087",
+          "note": "Continues building the soul-test shelf, now at sixteen entries, drawing her own comparisons across the water-world's gaps."
         }
       ]
     },

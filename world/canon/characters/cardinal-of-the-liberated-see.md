@@ -8,7 +8,7 @@ aliases:
   - the Cardinal of the Home Altar
 status: active
 first_appearance: ch-001
-last_appearance: ch-081
+last_appearance: ch-087
 location: the-liberated-see
 relationships:
   - to: silex
