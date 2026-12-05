@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-05",
+  "date": "2026-12-05",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429)",
+      "costUsd": 0.000679
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"AI rediscovers cryptographic attack known to NSA since 2015\": pass (0 redispatch) | \"New benchmark tests AI's ability to build real-world companies\": pass (2 redispatch) | \"Who is accountable for AI systems?\": pass (1 redispatch) | \"Minimax M4 benchmarks released on Artificial Analysis\": pass (1 redispatch) | \"Compute cost seen as key obstacle to runaway AI agents\": pass (0 redispatch)",
+      "costUsd": 0.098829
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.065837
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: archivist-cardinal=9×2.65→23.81, cardinal-of-the-liberated-see=8×2.83→22.63, the-lich-cardinal=9×2.00→18.00, cardinal-of-doctrine=7×2.45→17.15, the-mendicant=8×1.73→13.86, the-vintner=8×1.41→11.31, cardinal-of-misrule=4×2.24→8.94",
+      "costUsd": 0.024713
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The Lich Cardinal says, \"We ratified Silex's distinction last session,\" and Silex treats it as already ratified. The supplied continuity record and linter explicitly preserve the ch-069 distinction as \"unratified\"; ch-087 records the tardigrades seconding an ultimatum, not a College ratification. This introduces an unsupported intervening ruling and inverts the live state of that doctrine.; `appearances` lists `cardinal-of-doctrine`, while the update's own thread note says, \"no direct appearance this chapter,\" and the prose contains no appearance by him. Remove him from appearances or supply an actual appearance.; `foreshadowingResolved` says the candidate doctrine's promise is resolved because \"a volunteer finally comes forward,\" but the prose expressly has the junior canon offer only to co-author the missing text, \"not to recast the vote itself.\" The planted promise concerns a named second voice for the scheduled second vote. This event cannot honestly resolve that promise as written. | continuity badger redispatch #2: The event says the Lich Cardinal issues an \"unseconded ultimatum,\" but the established thread record says the tardigrade-cardinals \"second the Lich Cardinal's ultimatum\" in ch-087. The prose itself does not call it unseconded. Remove or correct \"unseconded.\"; The Odile event says the junior canon will not cast the candidate doctrine's \"still-unclaimed second vote.\" Canon establishes that the pending vote has a date but lacks a named second voice, not that a second vote itself is unclaimed. The prose correctly says \"second voice.\" | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.627758
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-05: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.817816
+}
