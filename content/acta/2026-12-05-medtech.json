@@ -1,0 +1,15 @@
+{
+  "runId": "2026-12-05-medtech",
+  "date": "2026-12-05",
+  "status": "quiet-day",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional] | 3 gathered stories already covered by the Specola — excluded: \"STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants\", \"STAT+: Hospital use of generative AI explodes, data show\", \"STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence\" | only 0 viable selections — quiet day declared",
+      "costUsd": 0.000363
+    }
+  ],
+  "totalCostUsd": 0.000363
+}
