@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-06-medtech",
+  "date": "2026-12-06",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional]",
+      "costUsd": 0.000985
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"FDA approves first drug for CNS lymphoma\": pass (0 redispatch) | \"Gene therapy death raises questions about brain-targeting approach\": pass (0 redispatch) | \"Jazz epilepsy drug achieves profound seizure reduction in early trial\": pass (1 redispatch) | \"Roche wins FDA approval for Gazyva to treat most common form of lupus\": pass (0 redispatch)",
+      "costUsd": 0.040736
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.061069
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.032275
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Vein That Asked Nicely\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.135065
+}
