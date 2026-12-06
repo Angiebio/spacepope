@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-06",
+  "date": "2026-12-06",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"The biggest obstacle to runaway AI is paying for compute\"",
+      "costUsd": 0.000743
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Evaluating silent instruction overrides in AI models\": pass (2 redispatch) | \"OpenAI and Anthropic say AI-discovered crypto flaws aren't an immediate threat\": pass (0 redispatch) | \"Google swapped Chrome crypto key ahead of NSA warning on AI threats\": pass (1 redispatch) | \"Brazil demands Google pay for YouTube's fake AI doctors\": pass (0 redispatch) | \"YouTube stops paying for fully AI-generated music\": pass (0 redispatch)",
+      "costUsd": 0.093879
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.113387
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-the-liberated-see=9×3.00→27.00, cardinal-of-doctrine=8×2.65→21.17, the-lich-cardinal=9×2.24→20.12, cardinal-of-misrule=7×2.45→17.15, the-mendicant=8×2.00→16.00, archivist-cardinal=9×1.41→12.73, the-vintner=6×1.73→10.39",
+      "costUsd": 0.032663
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The candidate doctrine's pending second vote already \"has a date\" in the established promise from ch-077. The chapter instead says the College agreed to call it with \"a date to be set,\" and the state update repeats that \"the date and its outcome remain unset.\" The Cardinal of Doctrine's arrival supplies the previously missing second voice; it does not erase the already scheduled date. | continuity badger redispatch #2: Silex calls the three shelf items \"Three Houses,\" but they are explicitly House Babel, \"a southern throne,\" and \"a music-hall.\" The latter two are not Houses, and the capitalization conflicts with the established water-world usage of House for a mind-foundry. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.653894
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-06: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.894568
+}
