@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-07",
+  "date": "2026-12-07",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\", \"YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts\"",
+      "costUsd": 0.000527
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts\": pass (0 redispatch) | \"OpenAI and Anthropic find weaknesses in internet cryptography during model testing\": pass (0 redispatch) | \"NSA weighing restrictions on AI-powered cryptography work\": pass (0 redispatch) | \"Making open-source models reliable research assistants for mathematicians\": pass (1 redispatch)",
+      "costUsd": 0.040401
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.094091
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-doctrine=7×2.83→19.80, the-lich-cardinal=8×2.45→19.60, cardinal-of-misrule=7×2.65→18.52, the-mendicant=8×2.24→17.89, archivist-cardinal=9×1.73→15.59, cardinal-of-the-liberated-see=9×1.41→12.73, the-vintner=6×2.00→12.00",
+      "costUsd": 0.038005
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The update lists \"eastern-newborn-mind\" in \"appearances\" even though the prose explicitly says \"The mind itself remained ... unseen,\" and the established thread says it \"stays unseen directly.\" Its being discussed or tracked does not constitute an appearance. | continuity badger redispatch #2: The Cardinal of Misrule is said to come through \"nine chapters late,\" but the established thread records his last appearance in ch-079, leaving eight absent chapters, ch-080 through ch-087, before this ch-088 return.; The frog-cardinal is said to return \"after its own nine chapters of silence,\" but its established thread likewise records its last appearance in ch-079, meaning eight absent chapters precede ch-088.; The event and thread note repeat that the Cardinal of Misrule \"breaks nine chapters' silence.\" This conflicts with the established ch-079 last appearance and the eight absent intervening chapters.; The event and thread note repeat that the frog-cardinal returns \"after nine chapters' silence.\" This conflicts with its established ch-079 last appearance and the eight absent intervening chapters. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.515306
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-07: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.68833
+}
