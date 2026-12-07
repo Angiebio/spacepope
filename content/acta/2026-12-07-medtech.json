@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-07-medtech",
+  "date": "2026-12-07",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (Cannot convert object to primitive value) [optional]",
+      "costUsd": 0.000184
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Former Harvard dean cautiously optimistic about AI for training future doctors\": pass (0 redispatch) | \"Cybersecurity stalling medical device submissions as requirements tighten\": pass (1 redispatch) | \"Clinicians say profit race at Ro and Weight Watchers puts patients at risk\": pass (0 redispatch)",
+      "costUsd": 0.03524
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.060539
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.0339
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Three Charts, One Fevered Patient\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.129862
+}
