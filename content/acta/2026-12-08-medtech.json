@@ -1,0 +1,15 @@
+{
+  "runId": "2026-12-08-medtech",
+  "date": "2026-12-08",
+  "status": "quiet-day",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (Cannot convert object to primitive value) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 3 gathered stories already covered by the Specola — excluded: \"Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors\", \"STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say\", \"The letter nobody wants: Why cybersecurity is stalling medical device submissions\" | only 0 viable selections — quiet day declared",
+      "costUsd": 0.000599
+    }
+  ],
+  "totalCostUsd": 0.000599
+}
