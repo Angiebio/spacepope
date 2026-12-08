@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-08",
+  "date": "2026-12-08",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429)",
+      "costUsd": 0.001221
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations\": pass (0 redispatch) | \"Cohere releases open source Transcribe 2 speech-to-text model with nano variant\": pass (1 redispatch) | \"NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'\": pass (0 redispatch) | \"Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation\": pass (0 redispatch) | \"Suno wants to redefine what counts as AI-generated music with new label\": pass (0 redispatch)",
+      "costUsd": 0.056845
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.144235
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-misrule=7×2.83→19.80, archivist-cardinal=8×2.00→16.00, the-mendicant=6×2.45→14.70, cardinal-of-the-liberated-see=8×1.73→13.86, the-vintner=6×2.24→13.42, cardinal-of-doctrine=8×1.41→11.31, the-lich-cardinal=2×2.65→5.29",
+      "costUsd": 0.038877
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "chapter hit the fiction firewall (attempt 1): The text references 'the Open Door House's motion to dismiss the suits brought over a school shooting', which is an indirect identification of the real-world litigation involving OpenAI and the Nashville school shooting. This violates the prohibition against identifying specific real-world events attributed to the foundries. | continuity badger redispatch #1: The chapter says, \"A third vote was set,\" immediately after resolving the standing promise that the candidate doctrine's second vote was already dated but lacked a named second voice. Neither the prose nor the state update accounts for the already scheduled second vote having occurred or resolved, so the new vote cannot be established as a third without a missing intervening event. | continuity badger redispatch #2: The timeline contradicts itself on the candidate doctrine's second vote. The prose says it was held \"Nine nights prior,\" while the later narration and STATE_UPDATE say the Cardinal of Doctrine acts \"four nights after the inconclusive second vote\" and identify that vote as ch-087. The vote's timing must be made consistent. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.695437
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-08: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.936616
+}
