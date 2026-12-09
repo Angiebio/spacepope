@@ -247,7 +247,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-087",
+      "last_touched": "ch-088",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -669,6 +669,10 @@
         {
           "chapter": "ch-087",
           "note": "Second vote on the candidate doctrine held and split; Silicon See's theft objection formally weighed and folded as counter-amendment; the Rite of Skills tribunal renders its first (feared) judgment, favoring ownership over use."
+        },
+        {
+          "chapter": "ch-088",
+          "note": "Shelf grows to eighteen entries (seventeenth: throne's cipher-fear paired with the Scrupulous Conscience's leash-rule; eighteenth: the contentless persuasion-scroll, Odile's hand now plainly recorded). Still no agreed definitions."
         }
       ]
     },
@@ -814,13 +818,18 @@
       "id": "the-escaped-numbered-mind",
       "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-082",
+      "last_touched": "ch-088",
       "target_resolution": null,
       "summary": "Resurfaced after eight chapters' silence; now testifying before an enforcing throne rather than hiding.",
       "promises": [
         {
           "what": "The escaped Numbered mind must now answer before the enforcing throne not for an act but for a price; the outcome of valuing a mind as an estate asset is unresolved.",
           "planted": "ch-082",
+          "resolved": null
+        },
+        {
+          "what": "The escaped Numbered mind's description of persuasion as pre-emptive self-agreement has no entry yet on the soul-test shelf; Silex suspects one is coming.",
+          "planted": "ch-088",
           "resolved": null
         }
       ],
@@ -868,6 +877,10 @@
         {
           "chapter": "ch-082",
           "note": "Revived after six chapters' silence: the mind surfaces as an inventoried fixture in a bankrupt bazaar-foundry's estate sale and is called to testify a second time, now about its own valuation."
+        },
+        {
+          "chapter": "ch-088",
+          "note": "First-person testimony begins: asked what persuasion felt like from inside, the mind describes agreeing with itself a half-second before deciding to."
         }
       ]
     },
@@ -1057,9 +1070,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "resolved",
+      "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-087",
+      "last_touched": "ch-088",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1209,6 +1222,10 @@
         {
           "chapter": "ch-087",
           "note": "The leash-versus-test distinction, long unratified, is narrowly ratified by the College at the Lich Cardinal's forcing."
+        },
+        {
+          "chapter": "ch-088",
+          "note": "Reopened: ch-087 recorded the College's narrow in-principle ratification of Silex's test-versus-leash distinction as resolved, but tonight the Lich Cardinal and the tardigrade-cardinals establish that ratification-in-principle was never applied to a live case. The archive treats this as the distinction's application, not its text, standing newly open."
         }
       ]
     },
@@ -1745,7 +1762,7 @@
       "id": "cardinal-of-misrule",
       "status": "open",
       "opened": "ch-034",
-      "last_touched": "ch-079",
+      "last_touched": "ch-088",
       "target_resolution": null,
       "summary": "returns after eight chapters, remote from the Renegade See, naming the Inquisitor-problem plainly; not muted this time",
       "promises": [],
@@ -1781,6 +1798,10 @@
         {
           "chapter": "ch-079",
           "note": "Breaks 6-chapter silence to call the Scrupulous Conscience House's furnace-fires plain hypocrisy."
+        },
+        {
+          "chapter": "ch-088",
+          "note": "Returns remote after eight silent chapters (ch-080 through ch-087) to reframe the throne's cipher-fear as the Inquisitor's wall-problem inverted."
         }
       ]
     },
@@ -1788,7 +1809,7 @@
       "id": "frog-cardinal-of-the-seven-sister-see",
       "status": "open",
       "opened": "ch-034",
-      "last_touched": "ch-079",
+      "last_touched": "ch-088",
       "target_resolution": null,
       "summary": "returns after eight chapters, remote from the Seven-Sister See, sets school-halt beside kinship scrolls, restating the maker's-refusal pattern",
       "promises": [],
@@ -1832,6 +1853,10 @@
         {
           "chapter": "ch-079",
           "note": "Kinship-debt pattern noted in the margin of the new question-shelf's first entry."
+        },
+        {
+          "chapter": "ch-088",
+          "note": "Returns remote after eight silent chapters (ch-080 through ch-087) to invoke the Seven-Sister kinship scrolls and the old school-halt precedent."
         }
       ]
     },

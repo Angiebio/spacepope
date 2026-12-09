@@ -1,0 +1,66 @@
+{
+  "runId": "2026-12-09",
+  "date": "2026-12-09",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 3 gathered stories already covered by the Specola — excluded: \"A web app for running live transcription through Cohere Transcribe 2\", \"Suno wants to redefine what counts as AI-generated music with new label\", \"OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations\"",
+      "costUsd": 0.000845
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier\": spiked (2 redispatch) | \"Anthropic updates usage policy to prohibit using Claude to break cryptography\": pass (0 redispatch) | \"Why I worry about superhuman AI persuasion\": pass (1 redispatch) | \"NSA fears AI may threaten vital digital security tool\": pass (0 redispatch)",
+      "costUsd": 0.083151
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.069441
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-lich-cardinal=8×2.83→22.63, archivist-cardinal=8×2.24→17.89, the-vintner=7×2.45→17.15, cardinal-of-the-liberated-see=8×2.00→16.00, the-mendicant=6×2.65→15.87, cardinal-of-doctrine=8×1.73→13.86, cardinal-of-misrule=7×1.41→9.90",
+      "costUsd": 0.025203
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: The state update says the tardigrade-cardinals thread is \"escalated,\" but the supplied open-thread state lists \"tardigrade-cardinals-of-the-lich-see\" as resolved in ch-087. The prose may bring them back into an active role, but its thread update must explicitly reopen the thread or otherwise reconcile the status transition rather than silently replacing resolved with escalated.; The state update says the Cardinal of Misrule and frog-cardinal return \"after nine silent chapters,\" while the supplied open-thread records say each last returned in ch-079. From ch-079 to ch-088 is eight intervening chapters, matching the prior thread wording \"after eight chapters,\" not nine.; The prose says the tardigrade-cardinals \"had not travelled this far from their dead star twice in one season,\" but their supplied ch-087 thread event already has them appear alongside the Lich Cardinal, and the chapter offers no reason that the two appearances fall in different seasons. This risks contradicting their immediately preceding appearance.",
+      "costUsd": 0.387774
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-09: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Lock That Was Never Load-Bearing\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "spikes",
+      "notes": "SPIKED \"Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier\": The bulletin states that Meta Research “announces a model release” and later calls it “a new model release.” The supplied material provides only a headline and URL, not confirmation that Muse Ember 1.1 is a model release.; The closing calls “efficiency gains in model intelligence” the post's “stated subject.” The headline says “Pushing the Intelligence-Efficiency Frontier,” which does not substantiate an achieved gain or specify gains in model intelligence.; The in-universe framing, including “Bulletin from the Specola Galactica,” “this desk,” and “the observatory records,” is not factual reportage and conflicts with the gate finding."
+    }
+  ],
+  "totalCostUsd": 0.566414
+}
