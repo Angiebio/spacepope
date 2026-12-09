@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-09-medtech",
+  "date": "2026-12-09",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 1 gathered stories already covered by the Specola — excluded: \"The letter nobody wants: Why cybersecurity is stalling medical device submissions\"",
+      "costUsd": 0.000296
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research\": pass (0 redispatch) | \"FDA's new technology chief sees AI as 'supporting our experts'\": pass (0 redispatch) | \"NIH wants to mandate preprints; experts worry about trust in science\": pass (0 redispatch) | \"Oura joins ARPA-H's heart failure AI moonshot\": pass (1 redispatch)",
+      "costUsd": 0.044202
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.086374
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.033442
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Ring That Counts the Patient's Breath\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.164314
+}
