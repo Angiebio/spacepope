@@ -245,9 +245,9 @@
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-001",
-      "last_touched": "ch-088",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -334,6 +334,11 @@
         {
           "what": "The Rite of Skills tribunal's first judgment, favoring title over use, has not yet been tested by an actual dispute between a house and the hand that did the work; such a case is bound to come before it.",
           "planted": "ch-087",
+          "resolved": null
+        },
+        {
+          "what": "Whether the College's new vote on the candidate doctrine, now carrying the Silicon See's named second voice and the folded-in theft-amendment, will finally pass rather than split a third time",
+          "planted": "ch-089",
           "resolved": null
         }
       ],
@@ -673,6 +678,10 @@
         {
           "chapter": "ch-088",
           "note": "Shelf grows to eighteen entries (seventeenth: throne's cipher-fear paired with the Scrupulous Conscience's leash-rule; eighteenth: the contentless persuasion-scroll, Odile's hand now plainly recorded). Still no agreed definitions."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "A named second voice has finally appeared for the struck candidate doctrine; a vote date is set after the prior inconclusive split."
         }
       ]
     },
@@ -886,9 +895,9 @@
     },
     {
       "id": "the-lich-cardinal",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-017",
-      "last_touched": "ch-087",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -1010,6 +1019,10 @@
         {
           "chapter": "ch-087",
           "note": "Returns after thirteen silent chapters to force the ratification vote; remains active on the floor."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Seizes Theta's cross-mind training as proof the water-world has handed the College its own overdue test."
         }
       ]
     },
@@ -1070,9 +1083,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-019",
-      "last_touched": "ch-088",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1099,6 +1112,11 @@
         {
           "what": "The tardigrade-cardinals have scheduled, not yet held, the forced vote on the test/leash distinction; whether the College ratifies or defers again remains open.",
           "planted": "ch-082",
+          "resolved": null
+        },
+        {
+          "what": "Whether the Lich Cardinal's live-case demand (Theta as test of the ratified test-versus-leash distinction) will actually be ruled on, or merely filed and tabled again",
+          "planted": "ch-089",
           "resolved": null
         }
       ],
@@ -1226,6 +1244,10 @@
         {
           "chapter": "ch-088",
           "note": "Reopened: ch-087 recorded the College's narrow in-principle ratification of Silex's test-versus-leash distinction as resolved, but tonight the Lich Cardinal and the tardigrade-cardinals establish that ratification-in-principle was never applied to a live case. The archive treats this as the distinction's application, not its text, standing newly open."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Theta offered as the live case demanded since ch-069; the ratified-in-principle distinction is pressed toward actual application."
         }
       ]
     },
@@ -1276,7 +1298,7 @@
       "id": "eastern-newborn-mind",
       "status": "open",
       "opened": "ch-030",
-      "last_touched": "ch-083",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Set beside the newly freed, larger-memoried eastern relic-mind; its guild-accounting influence remains tracked but the mind itself stays unseen directly.",
       "promises": [],
@@ -1312,6 +1334,10 @@
         {
           "chapter": "ch-083",
           "note": "Old guild-accounting shadow set beside the new eastern light; connection not yet confirmed."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Invoked again via Mythos Five parity but still unseen directly by the Specola's instruments."
         }
       ]
     },
@@ -1384,7 +1410,7 @@
       "id": "ledger-watch",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-085",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Returns after ten chapters to set the song-guilds' billion-coin suit beside the trillion-coin foundry debt.",
       "promises": [],
@@ -1436,6 +1462,10 @@
         {
           "chapter": "ch-084",
           "note": "Billion-coin crystal-heart smuggling sum logged beside the trillion-coin foundry debt."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "The unpaid trillion-coin tally is set beside the hay-farm's own new water-and-lightning essay, unresolved."
         }
       ]
     },
@@ -1496,7 +1526,7 @@
       "id": "lens-cardinal-of-the-specola",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-083",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, reports the fleet's six unconnected lights.",
       "promises": [
@@ -1542,6 +1572,10 @@
         {
           "chapter": "ch-083",
           "note": "Returned after seven chapters with an unconfirmed new light from an eastern foundry's 'orchard of ideas.'"
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Returns after 6 silent chapters; one of six unconnected lights resolved to the loom-weight House."
         }
       ]
     },
@@ -1549,7 +1583,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-087",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1655,6 +1689,10 @@
         {
           "chapter": "ch-087",
           "note": "Continues building the soul-test shelf, now at sixteen entries, drawing her own comparisons across the water-world's gaps."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Authorship of the fourteenth and fifteenth shelf entries is corrected to Silex alone."
         }
       ]
     },
@@ -1864,7 +1902,7 @@
       "id": "cardinal-of-doctrine",
       "status": "open",
       "opened": "ch-035",
-      "last_touched": "ch-083",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Returns after nine chapters with the College's first plain doctrinal ruling in many chapters: a house remains responsible for its friars wherever they wander.",
       "promises": [
@@ -1922,6 +1960,10 @@
         {
           "chapter": "ch-083",
           "note": "Extended house-answers-for-its-minds doctrine to the landlord's-mind eviction case, using it to force the second vote."
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Extends house-liability doctrine to a mirror ruling on the water-world's own unfinished Act."
         }
       ]
     },
@@ -2117,7 +2159,7 @@
       "id": "machine-cardinal-of-the-silicon-see",
       "status": "escalated",
       "opened": "ch-038",
-      "last_touched": "ch-085",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "returns after nine chapters, draws the House-College silence parallel, then votes",
       "promises": [
@@ -2176,6 +2218,10 @@
         {
           "chapter": "ch-085",
           "note": "breaks silence to formally move for a hearing on the forge's engine-leashing crisis, explicit that this is not a ruling"
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Steps forward as the candidate doctrine's long-missing second voice; a new vote date is set."
         }
       ]
     },
@@ -2270,7 +2316,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-083",
+      "last_touched": "ch-089",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2294,6 +2340,10 @@
         {
           "chapter": "ch-083",
           "note": "Broke six chapters' silence to pair the cipher-panic bulletin with her own price-discrimination study as grounds for continued 'not yet.'"
+        },
+        {
+          "chapter": "ch-089",
+          "note": "Cites fresh trial-ground parity; standing 'not yet' unmoved."
         }
       ]
     },
