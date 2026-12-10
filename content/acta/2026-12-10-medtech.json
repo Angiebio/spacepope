@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-10-medtech",
+  "date": "2026-12-10",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 3 gathered stories already covered by the Specola — excluded: \"STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’\", \"The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?\", \"STAT+: Oura joins ARPA-H’s heart failure AI moonshot\"",
+      "costUsd": 0.000311
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight\": pass (0 redispatch) | \"The case for slowing down health AI, and other takeaways from the Machine Learning for Health symposium\": pass (0 redispatch) | \"In a first, mouse embryos were grown entirely outside the womb until organs began forming\": pass (0 redispatch) | \"Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS\": pass (0 redispatch) | \"I tried to use AI to organize my way out of postpartum anxiety\": pass (0 redispatch)",
+      "costUsd": 0.03341
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.262321
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.037443
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Five Charts at the Foot of One Bed\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.333484
+}
