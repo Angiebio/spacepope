@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-11-medtech",
+  "date": "2026-12-11",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming\", \"Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS\"",
+      "costUsd": 0.000292
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"How AI could reshape IVF treatments\": pass (1 redispatch) | \"Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers\": pass (0 redispatch) | \"Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more\": pass (0 redispatch) | \"For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal\": pass (0 redispatch)",
+      "costUsd": 0.039743
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.076773
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.034008
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"A Needle Chosen by No Eye\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.150816
+}
