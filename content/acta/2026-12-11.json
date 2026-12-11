@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-11",
+  "date": "2026-12-11",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"Quoting Claude Model 4\"",
+      "costUsd": 0.001286
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Two House bills target open-weight AI with KYC checks and weight-release bans\": pass (0 redispatch) | \"Claude likes to silently change your contracts\": pass (0 redispatch) | \"Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement\": pass (0 redispatch) | \"Running local LLMs inside Datasette for data analysis and custom apps\": pass (1 redispatch)",
+      "costUsd": 0.047142
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.065915
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: archivist-cardinal=9×2.65→23.81, cardinal-of-the-liberated-see=9×2.45→22.05, cardinal-of-doctrine=8.5×2.24→19.01, the-mendicant=6×3.00→18.00, the-lich-cardinal=8×1.73→13.86, cardinal-of-misrule=4×2.00→8.00, the-vintner=2×2.83→5.66",
+      "costUsd": 0.026246
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "chapter hit the fiction firewall (attempt 1): The phrase 'machine-cardinal of the Silicon See' uses 'Silicon' which is a direct reference to the real-world 'Silicon Valley', the geographic and cultural hub of the AI labs. This violates the requirement to use only in-universe names for locations and entities. | continuity badger redispatch #1: The Keeper's resolution is misstated as trust \"without checking\" and an \"unchecked\" home-kept mind. The prose explicitly says it \"lives, checked once by a tinkerer\". Her planted question concerns trusting what has been checked rather than reading behind it forever, not dispensing with verification altogether. | continuity badger redispatch #2: The prose explicitly places “the Cardinal of Doctrine” in the College session, where he formally notes the objection, but `appearances` omits `cardinal-of-doctrine`. Add the Cardinal of Doctrine to the chapter's recorded appearances. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.684389
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-11: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.824979
+}
