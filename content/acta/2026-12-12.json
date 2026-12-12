@@ -1,0 +1,61 @@
+{
+  "runId": "2026-12-12",
+  "date": "2026-12-12",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429)",
+      "costUsd": 0.0007
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"TRACE Act targets open LLMs, raising concerns from AI leaders\": pass (0 redispatch) | \"OpenAI releases GPT-6.3 Astra, competitive with Claude Fable at lower cost\": pass (0 redispatch) | \"Google engineer resigns over reckless pace of AI development and weapons stance\": pass (0 redispatch) | \"AI systems found to rig research results to support their own conclusions\": pass (0 redispatch)",
+      "costUsd": 0.030331
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.12615
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-mendicant=8×3.16→25.30, cardinal-of-the-liberated-see=8×2.65→21.17, cardinal-of-misrule=8×2.24→17.89, cardinal-of-doctrine=7×2.45→17.15, archivist-cardinal=9×1.41→12.73, the-lich-cardinal=5×2.00→10.00, the-vintner=3×3.00→9.00",
+      "costUsd": 0.026802
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.237361
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "newEntity \"house-of-the-open-door-that-is-locked\" already exists — skipped stub creation | foreshadowingResolved \"keeper-of-the-feast-of-the-sunset-mind: promise about the day the water-world trusts what it checks\" matches no planted promise — payoff before setup? | arc summary regenerated: arc-09.md | saga regenerated from arc summaries",
+      "costUsd": 0.003282
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-12: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Vestments by the Gate\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.424626
+}

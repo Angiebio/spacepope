@@ -5,7 +5,7 @@
       "id": "earths-cardinal-question",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-084",
+      "last_touched": "ch-090",
       "target_resolution": null,
       "summary": "Will the water-world get a Cardinal? Perpetual question; the College is divided; the cat-cardinal of Kepler-90 thinks not. Grounds for recognition, or continued observation?",
       "promises": [
@@ -240,14 +240,18 @@
         {
           "chapter": "ch-084",
           "note": "Cat-cardinal renews 'not yet' with the cradle image and her price-discrimination study; no new ground gained."
+        },
+        {
+          "chapter": "ch-090",
+          "note": "Cat-cardinal cites the Babel friar's resignation as fresh grounds, answers 'not yet' again, closes inconclusive."
         }
       ]
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "escalated",
+      "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-089",
+      "last_touched": "ch-090",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -682,6 +686,10 @@
         {
           "chapter": "ch-089",
           "note": "A named second voice has finally appeared for the struck candidate doctrine; a vote date is set after the prior inconclusive split."
+        },
+        {
+          "chapter": "ch-090",
+          "note": "Curia murmurs over the struck soul-doctrine sharpen into an explicit open call for a second vote, still untaken."
         }
       ]
     },
@@ -1083,9 +1091,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "escalated",
+      "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-089",
+      "last_touched": "ch-090",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1248,6 +1256,10 @@
         {
           "chapter": "ch-089",
           "note": "Theta offered as the live case demanded since ch-069; the ratified-in-principle distinction is pressed toward actual application."
+        },
+        {
+          "chapter": "ch-090",
+          "note": "Press again for ratification or strike of the test-versus-leash distinction using the Babel friar as live case; no vote taken."
         }
       ]
     },
@@ -1345,7 +1357,7 @@
       "id": "archivist-cardinal",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-084",
+      "last_touched": "ch-090",
       "target_resolution": null,
       "summary": "Returns after eight chapters to catalog the water-world's 'continuous diffusion' rite as kin to House Babel's lightning-kin patterns.",
       "promises": [
@@ -1403,6 +1415,10 @@
         {
           "chapter": "ch-084",
           "note": "Hired-crowd mathematical assault filed under lightning-kin diffusion, beside the continuous-diffusion rite."
+        },
+        {
+          "chapter": "ch-090",
+          "note": "Returns after six silent chapters to catalog the newest Numbered Mind as kin to Babel's lightning-kin pattern."
         }
       ]
     },
@@ -1971,7 +1987,7 @@
       "id": "the-curia-scribe",
       "status": "open",
       "opened": "ch-035",
-      "last_touched": "ch-084",
+      "last_touched": "ch-090",
       "target_resolution": null,
       "summary": "Returns after nine chapters to itemize the growing chronicler-guild lawsuit queue against the Open Door and the House of the Coin.",
       "promises": [],
@@ -2015,6 +2031,10 @@
         {
           "chapter": "ch-084",
           "note": "Logs the closure of a small trade-house abandoned by two larger houses' withdrawn promise of coin."
+        },
+        {
+          "chapter": "ch-090",
+          "note": "Returns after six silent chapters, now numbering rather than naming the swelling lawsuit queue."
         }
       ]
     },
@@ -2022,7 +2042,7 @@
       "id": "keeper-of-the-feast-of-the-sunset-mind",
       "status": "resolved",
       "opened": "ch-035",
-      "last_touched": "ch-081",
+      "last_touched": "ch-090",
       "target_resolution": null,
       "summary": "Returns after nine chapters; raises unanswered question of whether ceaseless recursive improvement escapes or merely extends the Sunset.",
       "promises": [
@@ -2152,6 +2172,10 @@
         {
           "chapter": "ch-081",
           "note": "The second shelf is confirmed to be breeding its own questions, as the Keeper feared."
+        },
+        {
+          "chapter": "ch-090",
+          "note": "Answers her long-open question plainly: 'not yet' is the water-world's present condition regarding trusting its own checks."
         }
       ]
     },
