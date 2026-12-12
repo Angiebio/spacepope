@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-12-medtech",
+  "date": "2026-12-12",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 1 gathered stories already covered by the Specola — excluded: \"For Epicrispr's CEO, FSHD is personal. Now she's taking it public in a SPAC deal\"",
+      "costUsd": 0.000296
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Novartis CEO on AI and the pharma giant’s future\": pass (0 redispatch) | \"Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs\": pass (0 redispatch) | \"NIH to study Ozempic as long Covid treatment\": pass (0 redispatch) | \"Myeloma researchers are grappling with a word that once felt unreachable: cure\": pass (0 redispatch)",
+      "costUsd": 0.026973
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.07184
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.03434
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Patient Who Is Afraid of Its Own Good News\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.13345
+}
