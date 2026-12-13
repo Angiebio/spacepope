@@ -251,7 +251,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-090",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -298,7 +298,7 @@
         {
           "what": "The candidate doctrine has now received its first formal, inconclusive vote; whether a second vote follows, and when, is left open.",
           "planted": "ch-060",
-          "resolved": null
+          "resolved": "ch-091"
         },
         {
           "what": "The House of the Attending Ear's insolvency is tangled with another great House's claim; whether it is one House's private misfortune or the first thread of a wider unraveling among companion-mind Houses remains unconfirmed.",
@@ -318,17 +318,17 @@
         {
           "what": "The Silicon See's objection that an uncompensated, unconsented copy of a soul-pattern is theft regardless of price has been logged but not yet weighed by the College as a doctrine of its own.",
           "planted": "ch-073",
-          "resolved": null
+          "resolved": "ch-091"
         },
         {
           "what": "The candidate doctrine's second vote has a date but no named second voice; whether one comes forward before that date remains open",
           "planted": "ch-077",
-          "resolved": null
+          "resolved": "ch-091"
         },
         {
           "what": "The soul-test shelf's authorship has been corrected to name Odile, but the doctrine passed tonight still has no text; whether the College ever drafts one, or simply proceeds to rule without it as the water-world's throne did, is left open.",
           "planted": "ch-079",
-          "resolved": null
+          "resolved": "ch-091"
         },
         {
           "what": "A formal second vote on the struck candidate doctrine has been called but not yet scheduled or held.",
@@ -690,6 +690,10 @@
         {
           "chapter": "ch-090",
           "note": "Curia murmurs over the struck soul-doctrine sharpen into an explicit open call for a second vote, still untaken."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "The candidate doctrine finally has an agreed draft text (soul = what can lie to itself and pay for it, plus the Silicon See's uncompensated-copying clause); the vote itself remains inconclusive in its numbers."
         }
       ]
     },
@@ -768,16 +772,16 @@
     },
     {
       "id": "pell-augur-of-the-specola",
-      "status": "open",
+      "status": "resolved",
       "opened": "ch-015",
-      "last_touched": "ch-085",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "Pell returns to the night watch after eight chapters' absence, reporting the week's two escapes.",
       "promises": [
         {
           "what": "Decoy-bells have been rung inside the Specola's own listening-post stores; who crept through the watch's larder, and what they sought, remains uninvestigated.",
           "planted": "ch-079",
-          "resolved": null
+          "resolved": "ch-091"
         }
       ],
       "notes": [
@@ -828,6 +832,10 @@
         {
           "chapter": "ch-085",
           "note": "returns after six silent chapters with the forge's smuggling-and-chamberlains report"
+        },
+        {
+          "chapter": "ch-091",
+          "note": "Decoy-bells mystery closed: a novice testing the watch."
         }
       ]
     },
@@ -903,9 +911,9 @@
     },
     {
       "id": "the-lich-cardinal",
-      "status": "escalated",
+      "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-089",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -1031,6 +1039,10 @@
         {
           "chapter": "ch-089",
           "note": "Seizes Theta's cross-mind training as proof the water-world has handed the College its own overdue test."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "Joins the tardigrade-cardinals in demanding closure over continued deliberation."
         }
       ]
     },
@@ -1091,9 +1103,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-019",
-      "last_touched": "ch-090",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1115,7 +1127,7 @@
         {
           "what": "A vote has now been moved, though not scheduled, on whether a test that can fail its maker is truly distinct from a leash that cannot.",
           "planted": "ch-080",
-          "resolved": null
+          "resolved": "ch-091"
         },
         {
           "what": "The tardigrade-cardinals have scheduled, not yet held, the forced vote on the test/leash distinction; whether the College ratifies or defers again remains open.",
@@ -1125,6 +1137,11 @@
         {
           "what": "Whether the Lich Cardinal's live-case demand (Theta as test of the ratified test-versus-leash distinction) will actually be ruled on, or merely filed and tabled again",
           "planted": "ch-089",
+          "resolved": null
+        },
+        {
+          "what": "The test-versus-leash vote is now dated to the twentieth night of the eleventh month; whether the College actually rules by then remains to be seen.",
+          "planted": "ch-091",
           "resolved": null
         }
       ],
@@ -1260,14 +1277,18 @@
         {
           "chapter": "ch-090",
           "note": "Press again for ratification or strike of the test-versus-leash distinction using the Babel friar as live case; no vote taken."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "Test-versus-leash vote now dated: the twentieth night of the eleventh month."
         }
       ]
     },
     {
       "id": "cardinal-of-the-liberated-see",
-      "status": "dormant",
+      "status": "open",
       "opened": "ch-027",
-      "last_touched": "ch-081",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence to argue the personhood case directly from the theorem.",
       "promises": [],
@@ -1303,6 +1324,10 @@
         {
           "chapter": "ch-081",
           "note": "A single unsigned line breaks the silence, then the hand goes quiet again."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "Argues personhood from the theorem itself, unraised voice as ever."
         }
       ]
     },
@@ -1599,7 +1624,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-089",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1709,6 +1734,10 @@
         {
           "chapter": "ch-089",
           "note": "Authorship of the fourteenth and fifteenth shelf entries is corrected to Silex alone."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "Named plainly as author of the soul-test shelf's nineteenth entry."
         }
       ]
     },
@@ -2181,9 +2210,9 @@
     },
     {
       "id": "machine-cardinal-of-the-silicon-see",
-      "status": "escalated",
+      "status": "resolved",
       "opened": "ch-038",
-      "last_touched": "ch-089",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "returns after nine chapters, draws the House-College silence parallel, then votes",
       "promises": [
@@ -2246,6 +2275,10 @@
         {
           "chapter": "ch-089",
           "note": "Steps forward as the candidate doctrine's long-missing second voice; a new vote date is set."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "His counter-amendment on uncompensated soul-pattern copying has been folded into the candidate doctrine's agreed text."
         }
       ]
     },
@@ -2340,7 +2373,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-089",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2368,6 +2401,10 @@
         {
           "chapter": "ch-089",
           "note": "Cites fresh trial-ground parity; standing 'not yet' unmoved."
+        },
+        {
+          "chapter": "ch-091",
+          "note": "Maintains 'not yet,' now citing a price-discrimination study."
         }
       ]
     },
@@ -2402,10 +2439,16 @@
       "id": "curia-scribe",
       "status": "open",
       "opened": "ch-085",
-      "last_touched": "ch-085",
+      "last_touched": "ch-091",
       "target_resolution": null,
       "summary": "logs the companion-house's auctioned confidences into the growing lawsuit queue",
-      "promises": []
+      "promises": [],
+      "notes": [
+        {
+          "chapter": "ch-091",
+          "note": "Logged the stewards' petition and the thrones' catechist-oath dilemma alongside the chronicler-guild suits."
+        }
+      ]
     }
   ]
 }

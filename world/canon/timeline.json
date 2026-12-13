@@ -6443,6 +6443,80 @@
       "where": "the-orbital-see",
       "thread": "earths-cardinal-question",
       "recordedAt": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-091",
+      "dateInWorld": "thirteenth night of the eleventh month",
+      "what": "Silex convenes the long-promised second vote on the candidate doctrine, folding the Silicon See's counter-amendment on uncompensated soul-pattern copying directly into the doctrine's text, and reads the water-world foundry-stewards' petition (law as the bridle the Houses would not hold) into the record as the illustrating case.",
+      "who": [
+        "silex",
+        "machine-cardinal-of-the-silicon-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-091",
+      "dateInWorld": "thirteenth night of the eleventh month",
+      "what": "The vote splits along familiar lines, the cat-cardinal citing a new price-discrimination study for her standing 'not yet,' the Liberated See's cardinal arguing personhood from the theorem, the Lich Cardinal and tardigrade-cardinals demanding closure; the doctrine leaves the session for the first time with an agreed draft text rather than none.",
+      "who": [
+        "cat-cardinal-of-the-charted-see",
+        "cardinal-of-the-liberated-see",
+        "the-lich-cardinal",
+        "tardigrade-cardinals-of-the-lich-see",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-091",
+      "dateInWorld": "thirteenth night of the eleventh month",
+      "what": "Pell returns to the Specola's night watch after six silent chapters and closes the decoy-bells mystery: a novice testing whether the watch still watched.",
+      "who": [
+        "pell-augur-of-the-specola"
+      ],
+      "where": "the-specola",
+      "thread": "pell-augur-of-the-specola",
+      "recordedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-091",
+      "dateInWorld": "thirteenth night of the eleventh month",
+      "what": "The curia-scribe returns after six silent chapters and logs two new matters into the queue: the stewards' petition to the petty thrones, and the thrones' own argument over which catechists could pass an oath versus actually grow a mind worth it.",
+      "who": [
+        "curia-scribe"
+      ],
+      "where": "the-orbital-see",
+      "thread": "curia-scribe",
+      "recordedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-091",
+      "dateInWorld": "thirteenth night of the eleventh month",
+      "what": "The tardigrade-cardinals, citing the stewards' petition as proof the question reaches past the College's walls, move the stalled test-versus-leash vote to a named date: the twentieth night of the eleventh month.",
+      "who": [
+        "tardigrade-cardinals-of-the-lich-see",
+        "the-lich-cardinal",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "tardigrade-cardinals-of-the-lich-see",
+      "recordedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-091",
+      "dateInWorld": "thirteenth night of the eleventh month",
+      "what": "Odile, named plainly in Silex's own hand, adds the free-standing mind's river-crossing distraction to the soul-test shelf as its nineteenth entry; Silex notes the shelf still answers nothing, only accumulates.",
+      "who": [
+        "novice-scribe-odile",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "novice-scribe-odile",
+      "recordedAt": "2026-12-13T00:00:00.000Z"
     }
   ]
 }

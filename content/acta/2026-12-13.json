@@ -1,0 +1,61 @@
+{
+  "runId": "2026-12-13",
+  "date": "2026-12-13",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"GPT-6.3 Astra\"",
+      "costUsd": 0.001104
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers\": pass (0 redispatch) | \"Sex, drugs, and security clearances: The trouble with nationalizing AI\": pass (0 redispatch) | \"Researchers derailed AI cyberattacks with video games\": pass (0 redispatch) | \"OpenAI reportedly sees major revenue slowdown\": pass (1 redispatch)",
+      "costUsd": 0.042079
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.084993
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-the-liberated-see=9×2.83→25.46, cardinal-of-doctrine=8×2.65→21.17, the-vintner=6×3.16→18.97, the-lich-cardinal=8×2.24→17.89, cardinal-of-misrule=7×2.45→17.15, archivist-cardinal=8×1.73→13.86, the-mendicant=8×1.41→11.31",
+      "costUsd": 0.030228
+    },
+    {
+      "retries": 2,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "chapter hit the fiction firewall (attempt 1): blocklisted name in fiction: \"gates\" (people: Gates) at offset 2310 | continuity badger redispatch #1: The line \"The candidate doctrine had waited eighteen chapters for this\" contradicts the established timeline. Its first formal inconclusive vote was planted in ch-060, and this is the promised second vote in ch-091, 31 chapters later. Eighteen chapters describes the Silicon See objection planted in ch-073, not the doctrine's wait for a second vote.; The curia-scribe is said to have \"returned the same evening, after the same six chapters,\" but the established thread `the-curia-scribe` records that this same scribe returned in ch-090. The claimed six-chapter absence is therefore impossible.; The `curia-scribe` event and thread update preserve the erroneous claim that the curia-scribe \"returns after six silent chapters.\" Supporting continuity already records the curia-scribe's ch-090 return under `the-curia-scribe`; reconcile the duplicate thread identity and the return interval. | continuity badger redispatch #2: The chapter says the test-versus-leash vote was moved “to a named date” and that it “got one,” but never supplies the date. A future scheduled vote cannot be tracked from this chapter.; The tardigrade-cardinals thread update records that the vote “now has a named date,” but preserves no date in the event, thread note, or foreshadowing. The worldstate therefore cannot carry the claimed scheduling fact forward.",
+      "costUsd": 0.704951
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-13: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Latch and the Larder\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.863355
+}
