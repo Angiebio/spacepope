@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-13-medtech",
+  "date": "2026-12-13",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 4 gathered stories already covered by the Specola — excluded: \"A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future\", \"STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs\", \"STAT+: NIH to study Ozempic as long Covid treatment\", \"STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure\"",
+      "costUsd": 0.000314
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Beam Therapeutics' CRISPR therapy for sickle cell disease posts strong results\": pass (1 redispatch) | \"At ASH, excitement over Beam's sickle cell candidate and advances in multiple myeloma\": pass (0 redispatch) | \"BioNTech's deal with founders' new startup falls apart\": pass (0 redispatch) | \"BioNTech says it won't partner with founders' new company\": pass (0 redispatch)",
+      "costUsd": 0.043655
+    },
+    {
+      "retries": 2,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (4 fault(s)) | badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.337868
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.033706
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Blade That Writes, The Gate That Closes\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.415542
+}
