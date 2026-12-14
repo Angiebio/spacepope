@@ -1,0 +1,15 @@
+{
+  "runId": "2026-12-14-medtech",
+  "date": "2026-12-14",
+  "status": "quiet-day",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results\", \"STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma\" | only 1 viable selections — quiet day declared",
+      "costUsd": 0.000437
+    }
+  ],
+  "totalCostUsd": 0.000437
+}
