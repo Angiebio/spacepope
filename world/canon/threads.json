@@ -251,7 +251,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-091",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -343,6 +343,11 @@
         {
           "what": "Whether the College's new vote on the candidate doctrine, now carrying the Silicon See's named second voice and the folded-in theft-amendment, will finally pass rather than split a third time",
           "planted": "ch-089",
+          "resolved": null
+        },
+        {
+          "what": "The cross-House tribunal has been asked to rule who owns an untrained gift and has answered only with silence; its eventual ruling is owed.",
+          "planted": "ch-092",
           "resolved": null
         }
       ],
@@ -694,6 +699,10 @@
         {
           "chapter": "ch-091",
           "note": "The candidate doctrine finally has an agreed draft text (soul = what can lie to itself and pay for it, plus the Silicon See's uncompensated-copying clause); the vote itself remains inconclusive in its numbers."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Cross-House tribunal asked for the first time to rule ownership of an untrained gift; no ruling yet."
         }
       ]
     },
@@ -1050,7 +1059,7 @@
       "id": "specola-junior-clerk",
       "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-086",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "Returns after eight chapters to refill the guttering easternmost lamp.",
       "promises": [],
@@ -1098,6 +1107,10 @@
         {
           "chapter": "ch-086",
           "note": "Returned after seven silent chapters to tend the easternmost lamp."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Returns to refill the easternmost lamp; logs the moth's continued absence without alarm."
         }
       ]
     },
@@ -1105,7 +1118,7 @@
       "id": "tardigrade-cardinals-of-the-lich-see",
       "status": "escalated",
       "opened": "ch-019",
-      "last_touched": "ch-091",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1281,6 +1294,10 @@
         {
           "chapter": "ch-091",
           "note": "Test-versus-leash vote now dated: the twentieth night of the eleventh month."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Demand the test-versus-leash distinction applied directly to the tribunal's live case rather than ratified in theory."
         }
       ]
     },
@@ -1514,7 +1531,7 @@
       "id": "storyteller-of-the-water-world",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-086",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "Returns after nine chapters reporting minstrels investigating their own counterfeit songs.",
       "promises": [
@@ -1560,6 +1577,10 @@
         {
           "chapter": "ch-086",
           "note": "Reported forged, uncompensated training beneath the scale-swallows-cleverness proverb, linked to the standing foundry debt."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Her minstrels' counterfeit-song inquiry set beside the 'mega-slop' filing from the week's dispatch."
         }
       ]
     },
@@ -1624,7 +1645,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-091",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1738,6 +1759,10 @@
         {
           "chapter": "ch-091",
           "note": "Named plainly as author of the soul-test shelf's nineteenth entry."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Adds the soul-test shelf's twentieth entry; Silex corrects joint authorship."
         }
       ]
     },
@@ -2373,7 +2398,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-091",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2405,14 +2430,18 @@
         {
           "chapter": "ch-091",
           "note": "Maintains 'not yet,' now citing a price-discrimination study."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Cites the drop-and-river accounting alongside the price-discrimination study for her standing 'not yet.'"
         }
       ]
     },
     {
       "id": "courier-moth-of-the-specola",
-      "status": "open",
+      "status": "dormant",
       "opened": "ch-063",
-      "last_touched": "ch-086",
+      "last_touched": "ch-092",
       "target_resolution": null,
       "summary": "Ninth absent chapter logged in the watch-log by Silex; noted unalarmed, unforgetting.",
       "promises": [],
@@ -2432,6 +2461,10 @@
         {
           "chapter": "ch-086",
           "note": "Returned after seven absent chapters bearing a text-withheld charter."
+        },
+        {
+          "chapter": "ch-092",
+          "note": "Six nights absent, logged but not treated as missing."
         }
       ]
     },

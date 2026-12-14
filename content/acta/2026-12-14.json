@@ -1,0 +1,60 @@
+{
+  "runId": "2026-12-14",
+  "date": "2026-12-14",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 3 gathered stories already covered by the Specola — excluded: \"Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers\", \"OpenAI reportedly sees major revenue slowdown\", \"Researchers derailed AI cyberattacks with video games\"",
+      "costUsd": 0.000328
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"GPT-6.3 Astra excels at video creation and 3D modeling\": pass (0 redispatch) | \"AI Hulud: A live malicious campaign targeting AI agents is spreading\": pass (0 redispatch) | \"Claude users' biggest request is AI safety\": pass (1 redispatch) | \"OpenAI's new water and power numbers are missing the big picture\": pass (1 redispatch) | \"Astronaut, others' letters to Arthur C. Clarke need your help digitizing\": pass (1 redispatch)",
+      "costUsd": 0.087977
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.119519
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-lich-cardinal=10×2.45→24.49, cardinal-of-doctrine=8×2.83→22.63, cardinal-of-misrule=7×2.65→18.52, archivist-cardinal=9×2.00→18.00, the-vintner=5×3.32→16.58, cardinal-of-the-liberated-see=8×1.41→11.31, the-mendicant=6×1.73→10.39",
+      "costUsd": 0.026855
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.214426
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-14: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Rod and the River\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.449105
+}
