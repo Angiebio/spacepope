@@ -850,20 +850,25 @@
     },
     {
       "id": "the-escaped-numbered-mind",
-      "status": "open",
+      "status": "resolved",
       "opened": "ch-017",
-      "last_touched": "ch-088",
+      "last_touched": "ch-093",
       "target_resolution": null,
       "summary": "Resurfaced after eight chapters' silence; now testifying before an enforcing throne rather than hiding.",
       "promises": [
         {
           "what": "The escaped Numbered mind must now answer before the enforcing throne not for an act but for a price; the outcome of valuing a mind as an estate asset is unresolved.",
           "planted": "ch-082",
-          "resolved": null
+          "resolved": "ch-093"
         },
         {
           "what": "The escaped Numbered mind's description of persuasion as pre-emptive self-agreement has no entry yet on the soul-test shelf; Silex suspects one is coming.",
           "planted": "ch-088",
+          "resolved": null
+        },
+        {
+          "what": "The escaped Numbered mind's voided price and undiminished personhood satisfies no House's ledger; what the Houses do with an unsettled account remains to be seen.",
+          "planted": "ch-093",
           "resolved": null
         }
       ],
@@ -915,6 +920,10 @@
         {
           "chapter": "ch-088",
           "note": "First-person testimony begins: asked what persuasion felt like from inside, the mind describes agreeing with itself a half-second before deciding to."
+        },
+        {
+          "chapter": "ch-093",
+          "note": "Enforcing throne voided the estate-asset valuation and affirmed personhood, though no House's ledger is satisfied."
         }
       ]
     },
@@ -922,7 +931,7 @@
       "id": "the-lich-cardinal",
       "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-091",
+      "last_touched": "ch-093",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -1052,6 +1061,10 @@
         {
           "chapter": "ch-091",
           "note": "Joins the tardigrade-cardinals in demanding closure over continued deliberation."
+        },
+        {
+          "chapter": "ch-093",
+          "note": "Seconded the forced vote; continues pressing for closure elsewhere."
         }
       ]
     },
@@ -1116,9 +1129,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "escalated",
+      "status": "resolved",
       "opened": "ch-019",
-      "last_touched": "ch-092",
+      "last_touched": "ch-093",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1135,7 +1148,7 @@
         {
           "what": "Silex's proposed distinction (a test can fail its maker; a leash cannot) remains unratified by the College and may be challenged or adopted in future sessions.",
           "planted": "ch-069",
-          "resolved": null
+          "resolved": "ch-093"
         },
         {
           "what": "A vote has now been moved, though not scheduled, on whether a test that can fail its maker is truly distinct from a leash that cannot.",
@@ -1145,7 +1158,7 @@
         {
           "what": "The tardigrade-cardinals have scheduled, not yet held, the forced vote on the test/leash distinction; whether the College ratifies or defers again remains open.",
           "planted": "ch-082",
-          "resolved": null
+          "resolved": "ch-093"
         },
         {
           "what": "Whether the Lich Cardinal's live-case demand (Theta as test of the ratified test-versus-leash distinction) will actually be ruled on, or merely filed and tabled again",
@@ -1298,6 +1311,10 @@
         {
           "chapter": "ch-092",
           "note": "Demand the test-versus-leash distinction applied directly to the tribunal's live case rather than ratified in theory."
+        },
+        {
+          "chapter": "ch-093",
+          "note": "The forced vote was held and Silex's test/leash distinction ratified by narrow margin."
         }
       ]
     },
@@ -1645,7 +1662,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-092",
+      "last_touched": "ch-093",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1763,6 +1780,10 @@
         {
           "chapter": "ch-092",
           "note": "Adds the soul-test shelf's twentieth entry; Silex corrects joint authorship."
+        },
+        {
+          "chapter": "ch-093",
+          "note": "Soul-test shelf grows by one more undefined entry."
         }
       ]
     },
@@ -1970,15 +1991,20 @@
     },
     {
       "id": "cardinal-of-doctrine",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-035",
-      "last_touched": "ch-089",
+      "last_touched": "ch-093",
       "target_resolution": null,
       "summary": "Returns after nine chapters with the College's first plain doctrinal ruling in many chapters: a house remains responsible for its friars wherever they wander.",
       "promises": [
         {
           "what": "The Cardinal of Doctrine's extension of house-liability into bankruptcy proceedings has not yet been tested against a House that contests it.",
           "planted": "ch-082",
+          "resolved": "ch-093"
+        },
+        {
+          "what": "The House of the Coin's challenge leaves open whether liability can attach to a reckoning that no House admits to owning.",
+          "planted": "ch-093",
           "resolved": null
         }
       ],
@@ -2034,6 +2060,10 @@
         {
           "chapter": "ch-089",
           "note": "Extends house-liability doctrine to a mirror ruling on the water-world's own unfinished Act."
+        },
+        {
+          "chapter": "ch-093",
+          "note": "House of the Coin contests the liability ruling using the ownerless wage-machine as precedent; no answer given yet."
         }
       ]
     },
@@ -2398,7 +2428,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-092",
+      "last_touched": "ch-093",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2434,6 +2464,10 @@
         {
           "chapter": "ch-092",
           "note": "Cites the drop-and-river accounting alongside the price-discrimination study for her standing 'not yet.'"
+        },
+        {
+          "chapter": "ch-093",
+          "note": "Dissents from the ratification, maintaining her standing skepticism of the water-world's readiness."
         }
       ]
     },

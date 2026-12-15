@@ -1,0 +1,60 @@
+{
+  "runId": "2026-12-15",
+  "date": "2026-12-15",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"GPT-6.3 Astra is a beast at video creation and 3D modeling\", \"Claude users’ biggest request is AI safety\"",
+      "costUsd": 0.000312
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Algorithmic wage experiments destabilize nursing\": pass (0 redispatch) | \"Grad: open-source post-training stack for developers\": pass (0 redispatch) | \"DeepSeek-v4.1-Flash-1214 weights are out\": pass (1 redispatch) | \"Kara raises $8.2M to cool AI chips with lab-grown diamonds\": pass (1 redispatch) | \"Google's new Gemini agent takes on Muse and Instinct\": pass (0 redispatch)",
+      "costUsd": 0.06823
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.070361
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-doctrine=7×3.00→21.00, archivist-cardinal=9×2.24→20.12, cardinal-of-the-liberated-see=8×1.73→13.86, the-lich-cardinal=9×1.41→12.73, the-mendicant=6×2.00→12.00, cardinal-of-misrule=4×2.83→11.31, the-vintner=3×3.46→10.39",
+      "costUsd": 0.035187
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.213681
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-15: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Leash and the Ledger\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.387771
+}

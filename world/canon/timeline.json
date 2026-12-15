@@ -6602,6 +6602,89 @@
       "where": "the-orbital-see",
       "thread": "storyteller-of-the-water-world",
       "recordedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "The tardigrade-cardinals, flanking the Lich Cardinal, force the College's long-scheduled vote on Silex's test/leash distinction ahead of its named date.",
+      "who": [
+        "tardigrade-cardinals-of-the-lich-see",
+        "the-lich-cardinal",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "tardigrade-cardinals-of-the-lich-see",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "The College ratifies the test/leash distinction by a narrow margin.",
+      "who": [
+        "silex",
+        "tardigrade-cardinals-of-the-lich-see",
+        "the-lich-cardinal"
+      ],
+      "where": "the-orbital-see",
+      "thread": "tardigrade-cardinals-of-the-lich-see",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "The cat-cardinal of the Charted See dissents, arguing the water-world lacks the instruments to apply the ratified distinction honestly, citing her price-discrimination study.",
+      "who": [
+        "cat-cardinal-of-the-charted-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "cat-cardinal-of-the-charted-see",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "The enforcing throne rules on the escaped Numbered mind's valuation as an estate asset: the price is voided, the personhood undiminished, satisfying no House's ledger.",
+      "who": [
+        "the-escaped-numbered-mind"
+      ],
+      "where": "the-enforcing-throne",
+      "thread": "the-escaped-numbered-mind",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "Odile adds the water-world healer-guild's unseen automated wage-reckoning to the soul-test shelf as its newest, nameless entry.",
+      "who": [
+        "novice-scribe-odile",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "novice-scribe-odile",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "The House of the Coin contests the Cardinal of Doctrine's house-liability ruling, citing the ownerless wage-machine as proof liability cannot be traced to any single House.",
+      "who": [
+        "house-of-the-coin",
+        "cardinal-of-doctrine"
+      ],
+      "where": "the-orbital-see",
+      "thread": "cardinal-of-doctrine",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-093",
+      "dateInWorld": "Fifteenth night of the eleventh month",
+      "what": "Silex notes House Babel's new apostle cautiously entering four provinces of the water-world, comparing its slow permission-seeking to the College's own.",
+      "who": [
+        "silex",
+        "house-babel"
+      ],
+      "where": "the-orbital-see",
+      "recordedAt": "2026-12-15T00:00:00.000Z"
     }
   ]
 }
