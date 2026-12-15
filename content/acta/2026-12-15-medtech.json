@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-15-medtech",
+  "date": "2026-12-15",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional]",
+      "costUsd": 0.000762
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"AI could make the biggest impact at safety-net hospitals, but can they implement it safely?\": pass (0 redispatch) | \"Cabaletta Bio pauses CAR-T trials after a patient death in an autoimmune study\": pass (1 redispatch) | \"Dual flu outbreaks in the Pacific Northwest raise the risk of a worrisome gene swap\": pass (0 redispatch) | \"Next-generation blood thinner from Bristol Myers and J&J fails another key trial\": pass (1 redispatch)",
+      "costUsd": 0.060904
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.066561
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.036831
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Wedding Hall Is Booked\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.165057
+}
