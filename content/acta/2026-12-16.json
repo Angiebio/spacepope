@@ -1,0 +1,62 @@
+{
+  "runId": "2026-12-16",
+  "date": "2026-12-16",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"Kara raises $8.2M to cool AI chips with lab-grown diamonds\", \"Google’s new Gemini agent takes on Muse and Instinct\"",
+      "costUsd": 0.001164
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Can AI models think creatively? Scientists fed them fake universes to find out\": pass (1 redispatch) | \"Gemini Decision 2\": pass (2 redispatch) | \"OpenPilot 1.0\": pass (0 redispatch) | \"Lyria 4: Evolving music generation into co-production\": pass (1 redispatch) | \"Browser in the Agent API\": pass (1 redispatch)",
+      "costUsd": 0.130173
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.084381
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: archivist-cardinal=9×2.45→22.05, the-vintner=6×3.61→21.63, cardinal-of-misrule=7×3.00→21.00, cardinal-of-the-liberated-see=8×2.00→16.00, the-mendicant=6×2.24→13.42, cardinal-of-doctrine=7×1.41→9.90, the-lich-cardinal=0×1.73→0.00",
+      "costUsd": 0.027497
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: The `appearances` list records `the-unclaimed-archive-mind` as appearing, but the prose says it “has not been seen in twenty-four nights” and only has the Cardinal invoke it by report. The event text likewise says it is “still not directly located.” Remove it from appearances or distinguish mention from an on-page appearance.",
+      "costUsd": 0.370983
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "threadUpdate for unknown thread \"the-unclaimed-archive-mind\" — created as new thread",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-16: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Decision, the Second\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.614197
+}

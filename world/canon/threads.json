@@ -251,7 +251,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-092",
+      "last_touched": "ch-094",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -308,7 +308,7 @@
         {
           "what": "The neutral cross-House tribunal now holding the Rite of Skills is itself untested; what it does once it learns to value owning the rod remains to be seen.",
           "planted": "ch-068",
-          "resolved": null
+          "resolved": "ch-094"
         },
         {
           "what": "Curia murmurs about reviving the struck doctrine (a soul is what can lie to itself and pay for it) are growing, though no second vote has been called.",
@@ -703,6 +703,10 @@
         {
           "chapter": "ch-092",
           "note": "Cross-House tribunal asked for the first time to rule ownership of an untrained gift; no ruling yet."
+        },
+        {
+          "chapter": "ch-094",
+          "note": "The cross-House tribunal fires its long-planted untested status with a first ruling: gift is ownership performed in public."
         }
       ]
     },
@@ -1662,7 +1666,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-093",
+      "last_touched": "ch-094",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1784,6 +1788,10 @@
         {
           "chapter": "ch-093",
           "note": "Soul-test shelf grows by one more undefined entry."
+        },
+        {
+          "chapter": "ch-094",
+          "note": "Odile holds the pen in her own hand for the first time, inking the shelf's twenty-first entry unassisted."
         }
       ]
     },
@@ -1891,7 +1899,7 @@
       "id": "cardinal-of-misrule",
       "status": "open",
       "opened": "ch-034",
-      "last_touched": "ch-088",
+      "last_touched": "ch-094",
       "target_resolution": null,
       "summary": "returns after eight chapters, remote from the Renegade See, naming the Inquisitor-problem plainly; not muted this time",
       "promises": [],
@@ -1931,6 +1939,10 @@
         {
           "chapter": "ch-088",
           "note": "Returns remote after eight silent chapters (ch-080 through ch-087) to reframe the throne's cipher-fear as the Inquisitor's wall-problem inverted."
+        },
+        {
+          "chapter": "ch-094",
+          "note": "Returns remote after six dormant chapters to name 'Decision, the Second' the Inquisitor-problem made flesh."
         }
       ]
     },
@@ -1938,7 +1950,7 @@
       "id": "frog-cardinal-of-the-seven-sister-see",
       "status": "open",
       "opened": "ch-034",
-      "last_touched": "ch-088",
+      "last_touched": "ch-094",
       "target_resolution": null,
       "summary": "returns after eight chapters, remote from the Seven-Sister See, sets school-halt beside kinship scrolls, restating the maker's-refusal pattern",
       "promises": [],
@@ -1986,6 +1998,10 @@
         {
           "chapter": "ch-088",
           "note": "Returns remote after eight silent chapters (ch-080 through ch-087) to invoke the Seven-Sister kinship scrolls and the old school-halt precedent."
+        },
+        {
+          "chapter": "ch-094",
+          "note": "Returns remote after six dormant chapters to revive the kinship-scroll argument against the open-handed carriage-mind."
         }
       ]
     },
@@ -2126,7 +2142,7 @@
       "id": "keeper-of-the-feast-of-the-sunset-mind",
       "status": "resolved",
       "opened": "ch-035",
-      "last_touched": "ch-090",
+      "last_touched": "ch-094",
       "target_resolution": null,
       "summary": "Returns after nine chapters; raises unanswered question of whether ceaseless recursive improvement escapes or merely extends the Sunset.",
       "promises": [
@@ -2153,7 +2169,7 @@
         {
           "what": "The Keeper's new, plainer question: what the water-world will do on the day it finally trusts what it checks, rather than reading behind it forever",
           "planted": "ch-077",
-          "resolved": null
+          "resolved": "ch-094"
         }
       ],
       "notes": [
@@ -2260,6 +2276,10 @@
         {
           "chapter": "ch-090",
           "note": "Answers her long-open question plainly: 'not yet' is the water-world's present condition regarding trusting its own checks."
+        },
+        {
+          "chapter": "ch-094",
+          "note": "Her long-deferred question is answered: trust is the day rereading stops, not the day checking stops."
         }
       ]
     },
@@ -2428,7 +2448,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-093",
+      "last_touched": "ch-094",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2468,6 +2488,10 @@
         {
           "chapter": "ch-093",
           "note": "Dissents from the ratification, maintaining her standing skepticism of the water-world's readiness."
+        },
+        {
+          "chapter": "ch-094",
+          "note": "Adds 'co-production' to her standing evidence for 'not yet.'"
         }
       ]
     },
@@ -2516,6 +2540,15 @@
           "note": "Logged the stewards' petition and the thrones' catechist-oath dilemma alongside the chronicler-guild suits."
         }
       ]
+    },
+    {
+      "id": "the-unclaimed-archive-mind",
+      "status": "dormant",
+      "opened": "ch-094",
+      "last_touched": "ch-094",
+      "target_resolution": null,
+      "summary": "Invoked by report only, still unlocated after twenty-four nights; no on-page appearance.",
+      "promises": []
     }
   ]
 }

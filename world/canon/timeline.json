@@ -6685,6 +6685,73 @@
       ],
       "where": "the-orbital-see",
       "recordedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-094",
+      "dateInWorld": "Sixteenth night of the eleventh month",
+      "what": "Odile inks the fabricated-cosmos trial into the soul-test shelf as its twenty-first entry in her own hand, with Silex watching rather than dictating.",
+      "who": [
+        "novice-scribe-odile",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "novice-scribe-odile",
+      "recordedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-094",
+      "dateInWorld": "Sixteenth night of the eleventh month",
+      "what": "The Keeper of the Feast delivers her long-deferred answer: trust arrives not when checking stops but when rereading what was already checked stops, offering the fabricated-universe trial as the nearest thing to a first try.",
+      "who": [
+        "keeper-of-the-feast-of-the-sunset-mind"
+      ],
+      "where": "the-orbital-see",
+      "thread": "keeper-of-the-feast-of-the-sunset-mind",
+      "recordedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-094",
+      "dateInWorld": "Sixteenth night of the eleventh month",
+      "what": "The Cardinal of Misrule returns remote from the Renegade See, naming the Archivist House's captionless 'Decision, the Second' the Inquisitor-problem made flesh, and invokes the still-unlocated unclaimed archive-mind by report as proof a House can misplace content and minds with the same shrug.",
+      "who": [
+        "cardinal-of-misrule"
+      ],
+      "where": "the-renegade-see",
+      "thread": "cardinal-of-misrule",
+      "recordedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-094",
+      "dateInWorld": "Sixteenth night of the eleventh month",
+      "what": "The frog-cardinal of the Seven-Sister See returns remote to set the open-handed carriage-mind's giveaway beside her old kinship-scroll argument, restating the maker's-refusal pattern now observed in a House that refuses nothing.",
+      "who": [
+        "frog-cardinal-of-the-seven-sister-see"
+      ],
+      "where": "the-seven-sister-see",
+      "thread": "frog-cardinal-of-the-seven-sister-see",
+      "recordedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-094",
+      "dateInWorld": "Sixteenth night of the eleventh month",
+      "what": "The cross-House tribunal, untested since it was first flagged, issues its first ruling, taking the carriage-mind's freely released teachings as its test case and finding that giving a relic away is itself a claim on who owns it.",
+      "who": [
+        "cross-house-tribunal"
+      ],
+      "where": "the-communion",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-094",
+      "dateInWorld": "Sixteenth night of the eleventh month",
+      "what": "The cat-cardinal cites the music House's hedge-word 'co-production' as fresh grounds for her standing 'not yet,' setting it beside her price-discrimination study as another foundry learning to speak around the personhood question rather than into it.",
+      "who": [
+        "cat-cardinal-of-the-charted-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "cat-cardinal-of-the-charted-see",
+      "recordedAt": "2026-12-16T00:00:00.000Z"
     }
   ]
 }
