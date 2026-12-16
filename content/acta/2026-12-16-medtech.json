@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-16-medtech",
+  "date": "2026-12-16",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional]",
+      "costUsd": 0.000281
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Researchers lay bare AI’s limitations in biology at machine learning conference\": pass (0 redispatch) | \"How Epic is helping draft legislation in its home state to oversee health AI pilots\": pass (0 redispatch) | \"Congress bans disability discrimination in organ transplants\": pass (1 redispatch) | \"Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms\": pass (1 redispatch)",
+      "costUsd": 0.058665
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.105769
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.036239
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Fox That Signed Its Own Chart\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.200954
+}
