@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-17-medtech",
+  "date": "2026-12-17",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots\", \"STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference\"",
+      "costUsd": 0.000294
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Experts see a 'witch hunt' in AI scientific sleuthing\": pass (0 redispatch) | \"GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio\": pass (0 redispatch) | \"In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?\": pass (0 redispatch) | \"What my OCD taught me about doctoring in the age of AI\": pass (0 redispatch)",
+      "costUsd": 0.026148
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (2 fault(s))",
+      "costUsd": 0.228481
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.034069
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Patient Checks Its Own Pulse\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.288991
+}
