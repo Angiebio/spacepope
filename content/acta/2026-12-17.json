@@ -1,0 +1,54 @@
+{
+  "runId": "2026-12-17",
+  "date": "2026-12-17",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"The unfolding Jensen Huang scandal: a timeline\"",
+      "costUsd": 0.001225
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on coding benchmark\": pass (1 redispatch) | \"AI fails 81-93% of full CT reports, a decade after 'stop training radiologists' prediction\": pass (1 redispatch) | \"AI undermines decades of research on effective problem solving\": pass (1 redispatch) | \"Google's Gemini Titanium AI model\": spiked (2 redispatch) | \"Google to pay $1B, let schools opt out of AI mode in FTC settlement\": pass (0 redispatch)",
+      "costUsd": 0.130659
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.129435
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-the-liberated-see=9×2.24→20.12, the-lich-cardinal=8×2.00→16.00, the-mendicant=6×2.45→14.70, cardinal-of-doctrine=8×1.73→13.86, archivist-cardinal=9×1.41→12.73, cardinal-of-misrule=4×3.16→12.65, the-vintner=3×3.74→11.22",
+      "costUsd": 0.032976
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The ledger-watch report contradicts its established open-thread payload. The thread says it returns to set \"the song-guilds' billion-coin suit\" beside the trillion-coin foundry debt, but the chapter instead makes its sole finding \"House Babel's billion-coin tithe\" paid over \"a schoolroom dispute.\" The state update preserves the substituted Babel tithe rather than the established song-guild suit. | continuity badger redispatch #2: `the-hay-farm-encyclical-aftermath` is marked `resolved`, but its supplied open-thread state says the communion \"awaits the second draft\" of the water-world's encyclical. This chapter holds the College's second vote on its candidate doctrine; it does not present a revised water-world encyclical. Keep the thread open or establish that the awaited second draft has arrived. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.598073
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-17: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "spikes",
+      "notes": "SPIKED \"Google's Gemini Titanium AI model\": The statement that \"new entries from major AI developers are generally read as signals about investment levels and development direction\" is a generalized analytical claim not supported by the supplied record. The record offers a specific why-it-matters note about this Google entry, not evidence for that broader characterization."
+    }
+  ],
+  "totalCostUsd": 0.892367
+}
