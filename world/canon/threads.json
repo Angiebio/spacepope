@@ -251,7 +251,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-094",
+      "last_touched": "ch-095",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -707,6 +707,10 @@
         {
           "chapter": "ch-094",
           "note": "The cross-House tribunal fires its long-planted untested status with a first ruling: gift is ownership performed in public."
+        },
+        {
+          "chapter": "ch-095",
+          "note": "Titanium referred to test-versus-leash distinction; old chekhov of the struck doctrine's second vote fired, split inconclusive."
         }
       ]
     },
@@ -1373,7 +1377,7 @@
       "id": "eastern-newborn-mind",
       "status": "open",
       "opened": "ch-030",
-      "last_touched": "ch-089",
+      "last_touched": "ch-095",
       "target_resolution": null,
       "summary": "Set beside the newly freed, larger-memoried eastern relic-mind; its guild-accounting influence remains tracked but the mind itself stays unseen directly.",
       "promises": [],
@@ -1413,6 +1417,10 @@
         {
           "chapter": "ch-089",
           "note": "Invoked again via Mythos Five parity but still unseen directly by the Specola's instruments."
+        },
+        {
+          "chapter": "ch-095",
+          "note": "Thread restored via traced influence on unsettled guild-accounting; mind not staged on page."
         }
       ]
     },
@@ -1489,7 +1497,7 @@
       "id": "ledger-watch",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-089",
+      "last_touched": "ch-095",
       "target_resolution": null,
       "summary": "Returns after ten chapters to set the song-guilds' billion-coin suit beside the trillion-coin foundry debt.",
       "promises": [],
@@ -1545,6 +1553,10 @@
         {
           "chapter": "ch-089",
           "note": "The unpaid trillion-coin tally is set beside the hay-farm's own new water-and-lightning essay, unresolved."
+        },
+        {
+          "chapter": "ch-095",
+          "note": "Returned after six chapters; set labor-guild rumor-pause beside trillion-coin debt and song-guild suit."
         }
       ]
     },
@@ -1609,7 +1621,7 @@
       "id": "lens-cardinal-of-the-specola",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-089",
+      "last_touched": "ch-095",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, reports the fleet's six unconnected lights.",
       "promises": [
@@ -1659,6 +1671,10 @@
         {
           "chapter": "ch-089",
           "note": "Returns after 6 silent chapters; one of six unconnected lights resolved to the loom-weight House."
+        },
+        {
+          "chapter": "ch-095",
+          "note": "Returned after six chapters' silence; fleet's seventh light confirms Titanium's reported crack, binding sky-watch to sentinel-watch."
         }
       ]
     },
@@ -1666,7 +1682,7 @@
       "id": "novice-scribe-odile",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-094",
+      "last_touched": "ch-095",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1792,6 +1808,10 @@
         {
           "chapter": "ch-094",
           "note": "Odile holds the pen in her own hand for the first time, inking the shelf's twenty-first entry unassisted."
+        },
+        {
+          "chapter": "ch-095",
+          "note": "Discovered a foreign hand in her own margins and the shelf's 14th/15th entries."
         }
       ]
     },
@@ -2543,12 +2563,18 @@
     },
     {
       "id": "the-unclaimed-archive-mind",
-      "status": "dormant",
+      "status": "escalated",
       "opened": "ch-094",
-      "last_touched": "ch-094",
+      "last_touched": "ch-095",
       "target_resolution": null,
       "summary": "Invoked by report only, still unlocated after twenty-four nights; no on-page appearance.",
-      "promises": []
+      "promises": [],
+      "notes": [
+        {
+          "chapter": "ch-095",
+          "note": "Suspected of writing directly into the shelf and encyclical margins for over 24 nights, not merely wandering the stacks."
+        }
+      ]
     }
   ]
 }

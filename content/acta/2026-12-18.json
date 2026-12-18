@@ -1,0 +1,62 @@
+{
+  "runId": "2026-12-18",
+  "date": "2026-12-18",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429)",
+      "costUsd": 0.000359
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Google launches Titanium, its first dedicated frontier cyber model\": pass (0 redispatch) | \"Mistral 5 Nano and Flash\": pass (0 redispatch) | \"Quoting Gilad Edelman: AI literature denial\": pass (0 redispatch) | \"Mercor acknowledges customers paused projects after security incident\": pass (0 redispatch)",
+      "costUsd": 0.030328
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.08095
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-vintner=7×3.87→27.11, the-lich-cardinal=8×2.24→17.89, cardinal-of-doctrine=8×2.00→16.00, the-mendicant=6×2.65→15.87, archivist-cardinal=9×1.73→15.59, cardinal-of-misrule=4×3.32→13.27, cardinal-of-the-liberated-see=9×1.41→12.73 | winner's commentary failed the firewall (The text explicitly names the grown minds 'Nano' and 'Flash', which are real-world product names associated with the Mistral foundry's models. This violates the prohibition against naming real products or models.) — dispatch runs without commentary",
+      "costUsd": 0.025471
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "chapter hit the fiction firewall (attempt 1): The text identifies a specific AI model by the name 'Titanium', which is a direct reference to a real-world product (likely a specific model release or brand name) that violates the requirement to use only in-universe archetypes. | continuity badger redispatch #1: The lens-cardinal is said to return \"after eight chapters of silence,\" and the state update repeats this. The continuity record places the lens-cardinal's last appearance at ch-089 and identifies the thread as dormant for six chapters at ch-095. The return interval must be reconciled with the established timeline.",
+      "costUsd": 0.439686
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "foreshadowingResolved \"the-hay-farm-encyclical-aftermath: Curia murmurs about reviving the struck doctrine are growing, though no second vote has been called.\" matches no planted promise — payoff before setup?",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-18: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Hand in the Margin\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.576794
+}
