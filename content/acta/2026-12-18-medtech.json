@@ -1,0 +1,44 @@
+{
+  "runId": "2026-12-18-medtech",
+  "date": "2026-12-18",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing\", \"STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?\"",
+      "costUsd": 0.000284
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"AI agents currently lack the ability to reason about science, experiments show\": pass (1 redispatch) | \"Radiologist warns against uploading MRI scans to AI chatbots\": pass (0 redispatch) | \"Epic's lobbying over AI laws in its home state\": pass (0 redispatch) | \"FDA approves next-generation weight loss treatment from Novo Nordisk\": pass (0 redispatch)",
+      "costUsd": 0.052932
+    },
+    {
+      "retries": 2,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s)) | badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.286597
+    },
+    {
+      "retries": 1,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.090129
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Patient Asks a Stranger for Its Own Chart\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.429942
+}
