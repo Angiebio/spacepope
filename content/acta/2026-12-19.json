@@ -1,0 +1,50 @@
+{
+  "runId": "2026-12-19",
+  "date": "2026-12-19",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"Quoting Gilad Edelman\", \"Mercor acknowledges customers paused projects after security incident\"",
+      "costUsd": 0.000812
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Google AI interpretability lead resigns after three years\": pass (1 redispatch) | \"Expanding our safeguards on AI research\": pass (1 redispatch) | \"Thinking Machines launches its real-time AI model in limited preview\": pass (0 redispatch) | \"Anthropic wants to pace AI development as Wall Street bets on acceleration\": pass (2 redispatch) | \"Mistral takes aim at China's open AI dominance with two new models\": pass (0 redispatch)",
+      "costUsd": 0.090133
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (1 fault(s))",
+      "costUsd": 0.200084
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-vintner=7×4.00→28.00, cardinal-of-misrule=7×3.46→24.25, the-mendicant=8×2.83→22.63, the-lich-cardinal=9×2.45→22.05, archivist-cardinal=9×2.00→18.00, cardinal-of-doctrine=7×2.24→15.65, cardinal-of-the-liberated-see=8×1.73→13.86",
+      "costUsd": 0.025617
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The chapter says “the old split vote on the struck doctrine” was “inconclusive since the seventeenth night” and is now “closed.” The established promise explicitly says that curial murmurs are growing but “no second vote has been called.” A split second vote cannot be closed when it has not occurred.; The update records “the struck candidate doctrine's second vote” as a split result and resolves `the-hay-farm-encyclical-aftermath`. This contradicts the established no-second-vote state, and the thread remains substantively open because the hay-farm encyclical’s second draft is still incomplete.; The event calls the doctrine-vote promise “twenty-three-chapter-old,” but the supporting record says it was planted in ch-072 and has remained unfired for 24 chapters at ch-096. | continuity badger redispatch #2: The machine-cardinal's motion is described as \"pending eleven chapters\" and \"at last given a date,\" but the established thread says it was resolved in ch-091, when the machine-cardinal \"then votes.\" The chapter cannot present its scheduling as the first resolution of an already resolved motion without explicitly establishing a distinct, reopened motion.; The Archivist-Cardinal is said to be \"returning ... after six chapters of silence,\" although the established archivist-cardinal thread records a return in ch-090. At ch-096, that is five intervening silent chapters, not six. The curia-scribe has the same unsupported \"six-chapter silence\" count, while an existing curia-scribe thread records activity in ch-091.; The augur-departure event is located solely at \"the-orbital-see,\" although House Babel is located on \"the-water-world\" and the prose places the augur's exit at House Babel's gate and its announcement in the water-world's common square. Silex's later ledger entry can occur at the Orbital See, but the combined event needs a water-world location or must be split. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.636384
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-19: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.953031
+}
