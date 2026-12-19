@@ -1,0 +1,48 @@
+{
+  "runId": "2026-12-19-medtech",
+  "date": "2026-12-19",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 3 gathered stories already covered by the Specola — excluded: \"STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk\", \"Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this\", \"STAT+: Experiments show AI agents currently lack the ability to reason about science\"",
+      "costUsd": 0.000288
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Claude 'conjectures' some very weird biology\": pass (1 redispatch) | \"Merck and Moderna mRNA cancer vaccine shows early efficacy against bladder cancer\": pass (0 redispatch) | \"Novo Nordisk's next-generation obesity pill wins U.S. approval\": pass (0 redispatch) | \"GSK and RA Capital's China 'NewCo' bet on competing lung disease molecules\": spiked (2 redispatch)",
+      "costUsd": 0.095048
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (3 fault(s))",
+      "costUsd": 0.225781
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.036103
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Letter the Blood Learned to Read\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "spikes",
+      "notes": "SPIKED \"GSK and RA Capital's China 'NewCo' bet on competing lung disease molecules\": The sentence \"the deal's structure includes an upfront commitment with the total value reaching $1.4 billion contingent on undisclosed terms, consistent with standard biopharma acquisition agreements that tie final payouts to milestones\" invents deal-structure and milestone details. The source only says the buyout is worth up to $1.4 billion.; The statement that GSK is expanding its respiratory portfolio \"through external licensing rather than internal development\" is unsupported. The source reports a purchase that grants global rights, but does not characterize GSK's development strategy or compare it with internal development.; The claim that the acquisition is \"the company's latest move\" is unsupported because the supplied material provides no prior GSK respiratory transactions or portfolio history.; The description of RA Capital and a China-based \"NewCo\" as a \"competing effort\" and \"parallel activity\" overstates the available evidence. Those terms appear in the headline, but the supplied summary does not establish the entities' arrangement or the nature of competition with CMT-133.; The sentence saying the deal was \"a notable transaction in the biotech deal landscape for the period\" is unsupported editorial characterization absent from the source material."
+    }
+  ],
+  "totalCostUsd": 0.357221
+}
