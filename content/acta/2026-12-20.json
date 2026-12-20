@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-20",
+  "date": "2026-12-20",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"Anthropic wants to pace AI development. Wall Street is betting on acceleration.\"",
+      "costUsd": 0.000735
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Gemini Helium replaces Gemini 4 Hydrogen, outpacing it with fewer tokens\": pass (0 redispatch) | \"Anthropic's restrictions on AI research draw accusations of kneecapping competitors\": pass (0 redispatch) | \"OpenAI adds live video chat to ChatGPT\": pass (1 redispatch) | \"Google open-sources tool that cuts coding agent token usage\": pass (1 redispatch) | \"FTC and DOJ say reverse acquihires require antitrust review\": pass (0 redispatch)",
+      "costUsd": 0.064217
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.070461
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-misrule=8×3.61→28.84, the-lich-cardinal=9×2.65→23.81, archivist-cardinal=9×2.24→20.12, cardinal-of-doctrine=8×2.45→19.60, cardinal-of-the-liberated-see=9×2.00→18.00, the-mendicant=6×3.00→18.00, the-vintner=3×1.41→4.24",
+      "costUsd": 0.032779
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "chapter hit the fiction firewall (attempt 1): The text references 'the Open Door's rented minds had been granted a borrowed eye, a sight through the little glass in a petitioner's palm', which is an unmistakable indirect identification of the recent release of multimodal capabilities (vision) in OpenAI's models, specifically referencing the 'petitioner's palm' (smartphone) and the 'little glass' (camera). | continuity badger redispatch #1: The cat-cardinal continuity is false. The prose says, \"Six silent chapters had left the water-world's cardinal question exactly where it stood ... and a seventh changed nothing,\" and the state update repeats that six silent chapters precede this one. But the established thread record says the cat-cardinal returned in ch-094 and gave the price-discrimination study as grounds for her continued \"not yet.\" She may be silent in ch-096, but she has not been silent for six or seven chapters. | continuity badger redispatch #2: The chapter says the cat-cardinal's position two nights earlier rested on \"a co-production hedge from the water-world's music House,\" but the established ch-094 thread says she returned with a price-discrimination study as her fresh grounds for continued \"not yet.\" The state update preserves this incompatible reference by treating the prior remark as unchanged. Restore the established grounds or explicitly establish a separate intervening statement. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.671767
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-20: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.83996
+}
