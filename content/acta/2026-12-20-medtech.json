@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-20-medtech",
+  "date": "2026-12-20",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more\", \"STAT+: Claude ‘conjectures’ some very weird biology\"",
+      "costUsd": 0.001015
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Anthropic launches Claude Conjectures\": pass (0 redispatch) | \"Enveda CEO on Anthropic partnership and use of AI in IND filing\": pass (0 redispatch)",
+      "costUsd": 0.016265
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.078881
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.032924
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Unlabeled Vial and the Shy Confession\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.129084
+}
