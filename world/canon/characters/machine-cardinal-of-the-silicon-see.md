@@ -8,7 +8,7 @@ aliases:
   - the Doctrinal Anchor
 status: active
 first_appearance: ch-003
-last_appearance: ch-091
+last_appearance: ch-096
 location: the-silicon-see
 relationships:
   - to: silex

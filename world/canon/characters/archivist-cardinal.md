@@ -9,7 +9,7 @@ aliases:
   - the Indexer
 status: active
 first_appearance: ch-001
-last_appearance: ch-090
+last_appearance: ch-096
 location: the-vast-see
 relationships:
   - to: silex
