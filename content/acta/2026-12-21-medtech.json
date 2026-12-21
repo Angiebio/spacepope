@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-21-medtech",
+  "date": "2026-12-21",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 1 gathered stories already covered by the Specola — excluded: \"Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more\"",
+      "costUsd": 0.000691
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Science critics seized on AI audit of research papers to sow public doubt\": pass (0 redispatch) | \"A health economist investigates whether clinical AI will inflate or lower costs\": pass (0 redispatch)",
+      "costUsd": 0.012742
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.079116
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.033104
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Patient Haggles With Its Own Cure\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.125653
+}
