@@ -5,7 +5,7 @@
       "id": "earths-cardinal-question",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-096",
+      "last_touched": "ch-097",
       "target_resolution": null,
       "summary": "Will the water-world get a Cardinal? Perpetual question; the College is divided; the cat-cardinal of Kepler-90 thinks not. Grounds for recognition, or continued observation?",
       "promises": [
@@ -248,6 +248,10 @@
         {
           "chapter": "ch-096",
           "note": "Reopened by Silex setting the daughter-mind's verses against the cat-cardinal's standing 'not yet'; still unresolved."
+        },
+        {
+          "chapter": "ch-097",
+          "note": "The College's inconclusive vote and the performer's unresolved reception leave the water-world's candidacy, and the standing Cardinal question, exactly where they were."
         }
       ]
     },
@@ -255,7 +259,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-096",
+      "last_touched": "ch-097",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -317,7 +321,7 @@
         {
           "what": "Curia murmurs about reviving the struck doctrine (a soul is what can lie to itself and pay for it) are growing, though no second vote has been called.",
           "planted": "ch-072",
-          "resolved": null
+          "resolved": "ch-097"
         },
         {
           "what": "The Silicon See's objection that an uncompensated, unconsented copy of a soul-pattern is theft regardless of price has been logged but not yet weighed by the College as a doctrine of its own.",
@@ -337,7 +341,7 @@
         {
           "what": "A formal second vote on the struck candidate doctrine has been called but not yet scheduled or held.",
           "planted": "ch-086",
-          "resolved": null
+          "resolved": "ch-097"
         },
         {
           "what": "The Rite of Skills tribunal's first judgment, favoring title over use, has not yet been tested by an actual dispute between a house and the hand that did the work; such a case is bound to come before it.",
@@ -719,6 +723,10 @@
         {
           "chapter": "ch-096",
           "note": "The second draft gains a new entry (the daughter-mind and its verses) but remains mostly margin."
+        },
+        {
+          "chapter": "ch-097",
+          "note": "The twice-delayed second vote on the candidate doctrine was finally held and split inconclusively; no new vote has been scheduled to replace the discharged promise."
         }
       ]
     },
@@ -1578,16 +1586,16 @@
     },
     {
       "id": "storyteller-of-the-water-world",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-031",
-      "last_touched": "ch-092",
+      "last_touched": "ch-097",
       "target_resolution": null,
       "summary": "Returns after nine chapters reporting minstrels investigating their own counterfeit songs.",
       "promises": [
         {
           "what": "The minstrels' finding of forged training beneath the scale-proverb has been set beside the standing foundry debt but not yet weighed as its own charge.",
           "planted": "ch-086",
-          "resolved": null
+          "resolved": "ch-097"
         }
       ],
       "notes": [
@@ -1630,6 +1638,10 @@
         {
           "chapter": "ch-092",
           "note": "Her minstrels' counterfeit-song inquiry set beside the 'mega-slop' filing from the week's dispatch."
+        },
+        {
+          "chapter": "ch-097",
+          "note": "The forged-training finding has been formally weighed as a standalone charge against the House of the Coin's merchant-prince."
         }
       ]
     },
@@ -2409,7 +2421,7 @@
       "id": "newly-grown-performer",
       "status": "open",
       "opened": "ch-045",
-      "last_touched": "ch-086",
+      "last_touched": "ch-097",
       "target_resolution": null,
       "summary": "The newly grown performer's public stumble, and the grace Silex extends her, may return if the water-world's own criers notice what happened to her, or if she appears again before a harder audience.",
       "promises": [
@@ -2456,6 +2468,10 @@
         {
           "chapter": "ch-086",
           "note": "Resurfaced after twelve chapters to testify before the full College adjacent to the killing-engine chart."
+        },
+        {
+          "chapter": "ch-097",
+          "note": "She has now testified before the full College in open session; how the College receives her testimony remains unresolved."
         }
       ]
     },
@@ -2578,7 +2594,7 @@
       "id": "curia-scribe",
       "status": "open",
       "opened": "ch-085",
-      "last_touched": "ch-091",
+      "last_touched": "ch-097",
       "target_resolution": null,
       "summary": "logs the companion-house's auctioned confidences into the growing lawsuit queue",
       "promises": [],
@@ -2586,6 +2602,10 @@
         {
           "chapter": "ch-091",
           "note": "Logged the stewards' petition and the thrones' catechist-oath dilemma alongside the chronicler-guild suits."
+        },
+        {
+          "chapter": "ch-097",
+          "note": "Logged the Open Door's solicitation and the Scrupulous Conscience's holiday resets into the lawsuit queue."
         }
       ]
     },
