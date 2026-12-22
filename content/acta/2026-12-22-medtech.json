@@ -1,0 +1,15 @@
+{
+  "runId": "2026-12-22-medtech",
+  "date": "2026-12-22",
+  "status": "quiet-day",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"Science critics have seized on the ‘Great AI Audit’ of research papers to sow public doubt\", \"STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail\" | only 0 viable selections — quiet day declared",
+      "costUsd": 0.000515
+    }
+  ],
+  "totalCostUsd": 0.000515
+}
