@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-23-medtech",
+  "date": "2026-12-23",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional]",
+      "costUsd": 0.000278
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"HHS watchdog probes Epic over information blocking\": pass (0 redispatch) | \"Your AI remembers your health history. Can you take it with you?\": pass (1 redispatch) | \"FDA approves Gilead's CAR-T therapy for multiple myeloma\": pass (0 redispatch) | \"FDA approves Gilead's multiple myeloma cell therapy Zenddmya\": pass (0 redispatch)",
+      "costUsd": 0.041634
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.069856
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.032834
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Vault That Would Not Open Its Hand\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.144602
+}
