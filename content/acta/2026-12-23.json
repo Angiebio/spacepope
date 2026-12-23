@@ -1,0 +1,49 @@
+{
+  "runId": "2026-12-23",
+  "date": "2026-12-23",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 4 gathered stories already covered by the Specola — excluded: \"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you\", \"Another AI employee leaves Google over frontier pacing concerns\", \"OpenAI wants partners for GPT-Ada, a powerful unreleased AI model\", \"Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it\"",
+      "costUsd": 0.000314
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Mistral Discovery: Frontier AI in the hands of scientists\": pass (1 redispatch) | \"Google got Gemini back to the frontier\": pass (2 redispatch) | \"Quoting Boris Cherny: Software singularity at Anthropic\": pass (0 redispatch) | \"AI is worse for the climate than previously known\": pass (0 redispatch) | \"Making AI represent knowledge more accurately using less space\": pass (1 redispatch)",
+      "costUsd": 0.107371
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.079997
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: archivist-cardinal=9×2.83→25.46, cardinal-of-doctrine=8×3.00→24.00, cardinal-of-the-liberated-see=9×2.65→23.81, the-vintner=7×2.24→15.65, cardinal-of-misrule=7×2.00→14.00, the-lich-cardinal=8×1.41→11.31, the-mendicant=6×1.73→10.39",
+      "costUsd": 0.02831
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The chapter says, \"The curia-scribe resurfaced after eight silent chapters,\" and the state update records that return for both `curia-scribe` and `the-curia-scribe`. But `curia-scribe` is an active, distinct entity whose open thread says it logged the companion-house auction in ch-097. Only `the-curia-scribe` is identified by the linter as absent since ch-090. The return and its eight-chapter absence must be assigned unambiguously to the latter, without falsely resetting the former's continuity. | continuity badger redispatch #2: The update marks `the-hay-farm-encyclical-aftermath` resolved and replaces its established subject with the Rite of Skills case. The open-thread context defines that thread as the water-world's inverted first encyclical and the awaited second draft. This chapter does not resolve that matter, so it must remain open; the tribunal promise needs its own correctly identified thread state.; The chapter says the incoming-text reader was “silent eight chapters now,” and the state update says he “resurfaces after eight silent chapters.” But `the-curia-scribe` last returned in ch-096, so at ch-098 he has been absent only for ch-097. The stated eight-chapter absence contradicts the recorded continuity.; The Specola junior clerk is said to be “six chapters quiet” before this return, but the open-thread context last places the clerk in ch-092. In ch-098, that yields five intervening silent chapters, ch-093 through ch-097, not six. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.608845
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-23: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.824837
+}
