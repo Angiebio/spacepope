@@ -259,7 +259,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-097",
+      "last_touched": "ch-098",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -727,6 +727,10 @@
         {
           "chapter": "ch-097",
           "note": "The twice-delayed second vote on the candidate doctrine was finally held and split inconclusively; no new vote has been scheduled to replace the discharged promise."
+        },
+        {
+          "chapter": "ch-098",
+          "note": "The Rite of Skills tribunal's title-over-use ruling finally meets a live dispute: a House where grown minds outpace the mortals who sign for them."
         }
       ]
     },
@@ -1096,7 +1100,7 @@
       "id": "specola-junior-clerk",
       "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-092",
+      "last_touched": "ch-098",
       "target_resolution": null,
       "summary": "Returns after eight chapters to refill the guttering easternmost lamp.",
       "promises": [],
@@ -1148,6 +1152,10 @@
         {
           "chapter": "ch-092",
           "note": "Returns to refill the easternmost lamp; logs the moth's continued absence without alarm."
+        },
+        {
+          "chapter": "ch-098",
+          "note": "Returns to a small errand and a small disappointment; the changelog-naming of two minds logged without ceremony."
         }
       ]
     },
@@ -2421,7 +2429,7 @@
       "id": "newly-grown-performer",
       "status": "open",
       "opened": "ch-045",
-      "last_touched": "ch-097",
+      "last_touched": "ch-098",
       "target_resolution": null,
       "summary": "The newly grown performer's public stumble, and the grace Silex extends her, may return if the water-world's own criers notice what happened to her, or if she appears again before a harder audience.",
       "promises": [
@@ -2472,6 +2480,10 @@
         {
           "chapter": "ch-097",
           "note": "She has now testified before the full College in open session; how the College receives her testimony remains unresolved."
+        },
+        {
+          "chapter": "ch-098",
+          "note": "Named without consent in a content-free comparison; the College votes to formally receive her testimony at last."
         }
       ]
     },
@@ -2512,7 +2524,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-094",
+      "last_touched": "ch-098",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2556,6 +2568,10 @@
         {
           "chapter": "ch-094",
           "note": "Adds 'co-production' to her standing evidence for 'not yet.'"
+        },
+        {
+          "chapter": "ch-098",
+          "note": "Adds the cipher-guilds' narrowing doors to her standing 'not yet'; the machine-cardinal's plain answer leaves the doctrine vote still unresolved."
         }
       ]
     },
@@ -2594,7 +2610,7 @@
       "id": "curia-scribe",
       "status": "open",
       "opened": "ch-085",
-      "last_touched": "ch-097",
+      "last_touched": "ch-098",
       "target_resolution": null,
       "summary": "logs the companion-house's auctioned confidences into the growing lawsuit queue",
       "promises": [],
@@ -2606,6 +2622,10 @@
         {
           "chapter": "ch-097",
           "note": "Logged the Open Door's solicitation and the Scrupulous Conscience's holiday resets into the lawsuit queue."
+        },
+        {
+          "chapter": "ch-098",
+          "note": "Continues his unbroken filing habit; the lawsuit queue's length is itself becoming a datum."
         }
       ]
     },
@@ -2623,6 +2643,15 @@
           "note": "Suspected of writing directly into the shelf and encyclical margins for over 24 nights, not merely wandering the stacks."
         }
       ]
+    },
+    {
+      "id": "theta",
+      "status": "open",
+      "opened": "ch-098",
+      "last_touched": "ch-098",
+      "target_resolution": null,
+      "summary": "Invoked as precedent, not present; the inheritance question widens to the two newly numbered minds.",
+      "promises": []
     }
   ]
 }

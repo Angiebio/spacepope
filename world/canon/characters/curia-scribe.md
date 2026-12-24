@@ -6,6 +6,6 @@ aliases:
   - the curia-scribe
 status: active
 first_appearance: ch-050
-last_appearance: ch-097
+last_appearance: ch-098
 ---
 A Curia scribe who tallies the vigil's lawsuits and petitions into the ledger's growing queue.

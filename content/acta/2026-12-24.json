@@ -1,0 +1,63 @@
+{
+  "runId": "2026-12-24",
+  "date": "2026-12-24",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"Quoting Boris Cherny\"",
+      "costUsd": 0.001097
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Inside Anthropic, AI agents run the show and humans try to catch up\": pass (0 redispatch) | \"llm-anthropic 0.32 adds Claude Opus 5.6 and Sonnet 5.6 models\": pass (0 redispatch) | \"Indian nonprofit asks regulator to block Meta's Muse on WhatsApp unless rivals allowed\": pass (1 redispatch) | \"Are we in the middle of the next crypto war?\": pass (0 redispatch) | \"Neon vs. Opus: what benchmarks can't tell you about AI model performance\": pass (0 redispatch)",
+      "costUsd": 0.050598
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (3 fault(s))",
+      "costUsd": 0.276244
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-doctrine=8×3.16→25.30, cardinal-of-the-liberated-see=8×2.83→22.63, the-vintner=6×2.45→14.70, the-lich-cardinal=7×1.73→12.12, the-mendicant=6×2.00→12.00, cardinal-of-misrule=4×2.24→8.94, archivist-cardinal=6×1.41→8.49",
+      "costUsd": 0.042096
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "chapter hit the fiction firewall (attempt 1): The text references 'the machine-cardinal of the Silicon See', which is an indirect identification of the real-world entity 'Silicon Valley' and its associated tech industry power structures, violating the requirement to use only sanctioned in-universe terminology. | continuity badger redispatch #1: The curia-scribe is said to have “returned to the watch that night, eight chapters quiet,” but the active `curia-scribe` thread records an appearance in ch-097, when he logged the companion-house’s auctioned confidences. This cannot be an eight-chapter return.",
+      "costUsd": 0.464074
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "notes": "threadUpdate for unknown thread \"theta\" — created as new thread | foreshadowingResolved \"The Rite of Skills tribunal's title-over-use ruling has now been tested by an actual dispute between a house and the hands that did the work.\" matches no planted promise — payoff before setup? | foreshadowingResolved \"How the College receives the newly-grown performer's testimony is resolved: it votes, for the first time, to formally receive it.\" matches no planted promise — payoff before setup?",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-24: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Hand That Did the Work\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.834108
+}

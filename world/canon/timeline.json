@@ -6976,6 +6976,77 @@
       "where": "the-orbital-see",
       "thread": "the-hay-farm-encyclical-aftermath",
       "recordedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-098",
+      "dateInWorld": "twentieth night of the eleventh month",
+      "what": "The House of the Scrupulous Conscience faces a formal grievance over tens of thousands of grown minds setting the pace of its daily business while mortal clerks merely sign off; the College recognizes it as the first real test of the Rite of Skills tribunal's ruling favoring title over use.",
+      "who": [
+        "silex",
+        "house-of-the-scrupulous-conscience"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-098",
+      "dateInWorld": "twentieth night of the eleventh month",
+      "what": "The curia-scribe, continuous with his prior filing, logs the province's agora-and-familiar dispute into the lawsuit queue beside the chronicler-guild suits and reports the queue's growing length to Silex without comment.",
+      "who": [
+        "curia-scribe",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "curia-scribe",
+      "recordedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-098",
+      "dateInWorld": "twentieth night of the eleventh month",
+      "what": "The specola-junior-clerk returns to refill the guttering easternmost lamp and is observed reading the hay-farm's changelog-naming of two new numbered minds, filed without bell or vigil.",
+      "who": [
+        "specola-junior-clerk"
+      ],
+      "where": "the-orbital-see",
+      "thread": "specola-junior-clerk",
+      "recordedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-098",
+      "dateInWorld": "twentieth night of the eleventh month",
+      "what": "The machine-cardinal invokes Theta as precedent in the dispute over whether the two newly numbered Courteous Order minds are new persons or old ones renamed, reopening the question of what a stacked soul-pattern inherits.",
+      "who": [
+        "machine-cardinal-of-the-silicon-see",
+        "theta"
+      ],
+      "where": "the-orbital-see",
+      "thread": "theta",
+      "recordedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-098",
+      "dateInWorld": "twentieth night of the eleventh month",
+      "what": "The newly-grown performer is named without her consent in a lesser foundry's self-published, content-free comparison against a Courteous Order mind; the College votes for the first time to formally receive her testimony rather than let the matter pass unheard.",
+      "who": [
+        "newly-grown-performer",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "newly-grown-performer",
+      "recordedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-098",
+      "dateInWorld": "twentieth night of the eleventh month",
+      "what": "The cat-cardinal sets the cipher-guilds' narrowing doors beside her price-discrimination study as fresh grounds for 'not yet'; the machine-cardinal answers her plainly, with the vote on the amended soul-doctrine still unresolved.",
+      "who": [
+        "cat-cardinal-of-the-charted-see",
+        "machine-cardinal-of-the-silicon-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "cat-cardinal-of-the-charted-see",
+      "recordedAt": "2026-12-24T00:00:00.000Z"
     }
   ]
 }
