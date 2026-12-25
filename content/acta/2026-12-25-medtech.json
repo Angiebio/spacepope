@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-25-medtech",
+  "date": "2026-12-25",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional]",
+      "costUsd": 0.000259
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"AI chatbots give safe medical advice until users push back, study finds\": pass (0 redispatch) | \"Top medtech AI stories of 2026\": pass (0 redispatch) | \"Surgery helps prosthetics feel like a natural extension of the body\": pass (0 redispatch) | \"AstraZeneca takes $374M hit as Ionis withdraws from gene-silencing drug pact\": pass (0 redispatch)",
+      "costUsd": 0.026776
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.121072
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.034125
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Ward That Agrees With You\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.182231
+}
