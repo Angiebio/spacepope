@@ -1,0 +1,61 @@
+{
+  "runId": "2026-12-25",
+  "date": "2026-12-25",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"Quoting Boris Cherny\", \"Inside Anthropic, AI agents run the show and humans try to catch up\"",
+      "costUsd": 0.00056
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Sam Altman proposes a new federal agency for AI safety\": pass (0 redispatch) | \"Silicon Valley is debating whether AI should rule us\": pass (2 redispatch) | \"US AI regulations, from principles to a lack of actions\": pass (1 redispatch) | \"In defense of OpenAI's anti-capitalist poet AI agents\": pass (0 redispatch)",
+      "costUsd": 0.080064
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.059098
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-the-liberated-see=9×3.00→27.00, cardinal-of-misrule=9×2.45→22.05, the-mendicant=8×2.24→17.89, archivist-cardinal=9×1.73→15.59, the-lich-cardinal=7×2.00→14.00, cardinal-of-doctrine=8×1.41→11.31, the-vintner=4×2.65→10.58",
+      "costUsd": 0.027137
+    },
+    {
+      "retries": 1,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "continuity badger redispatch #1: The curia-scribe is said to have \"resurfaced after nine chapters of silence,\" but the open-thread record says \"curia-scribe\" logged a lawsuit-queue matter in ch-098. The duplicate cards and threads for \"curia-scribe\" and \"the-curia-scribe\" describe the same Curia function, so this needs a single identity or an explicit distinction before assigning a nine-chapter absence.; Silex calls the escaped Numbered mind's testimony \"the one given three chapters past,\" but the established thread records that mind's last appearance and testimony in ch-093. In ch-099, that is not three chapters ago.; The hay-farm aftermath updates call this dream-architect case a \"second live dispute,\" while the established promise says the title-over-use judgment had \"not yet been tested by an actual dispute,\" and the prose correctly presents this as the first test. The update must not imply an earlier live test that the canon denies.",
+      "costUsd": 0.449301
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-25: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dressed as Terror\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.616159
+}

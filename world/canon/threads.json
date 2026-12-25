@@ -5,7 +5,7 @@
       "id": "earths-cardinal-question",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-097",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "Will the water-world get a Cardinal? Perpetual question; the College is divided; the cat-cardinal of Kepler-90 thinks not. Grounds for recognition, or continued observation?",
       "promises": [
@@ -252,14 +252,18 @@
         {
           "chapter": "ch-097",
           "note": "The College's inconclusive vote and the performer's unresolved reception leave the water-world's candidacy, and the standing Cardinal question, exactly where they were."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "The baron's petition for self-supervision becomes new fodder in the perpetual candidacy debate."
         }
       ]
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "open",
+      "status": "escalated",
       "opened": "ch-001",
-      "last_touched": "ch-098",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -356,6 +360,11 @@
         {
           "what": "The cross-House tribunal has been asked to rule who owns an untrained gift and has answered only with silence; its eventual ruling is owed.",
           "planted": "ch-092",
+          "resolved": null
+        },
+        {
+          "what": "The Rite of Skills tribunal now faces two live disputes testing its title-over-use ruling, the Scrupulous Conscience hearing and the dream-architects' jurisdictional dispute, neither yet decided.",
+          "planted": "ch-099",
           "resolved": null
         }
       ],
@@ -731,6 +740,10 @@
         {
           "chapter": "ch-098",
           "note": "The Rite of Skills tribunal's title-over-use ruling finally meets a live dispute: a House where grown minds outpace the mortals who sign for them."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "A second live dispute (the dream-architects' jurisdictional claim) now joins the Scrupulous Conscience hearing; the title-over-use ruling faces two tests, neither decided."
         }
       ]
     },
@@ -878,9 +891,9 @@
     },
     {
       "id": "the-escaped-numbered-mind",
-      "status": "resolved",
+      "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-093",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "Resurfaced after eight chapters' silence; now testifying before an enforcing throne rather than hiding.",
       "promises": [
@@ -892,7 +905,7 @@
         {
           "what": "The escaped Numbered mind's description of persuasion as pre-emptive self-agreement has no entry yet on the soul-test shelf; Silex suspects one is coming.",
           "planted": "ch-088",
-          "resolved": null
+          "resolved": "ch-099"
         },
         {
           "what": "The escaped Numbered mind's voided price and undiminished personhood satisfies no House's ledger; what the Houses do with an unsettled account remains to be seen.",
@@ -952,6 +965,10 @@
         {
           "chapter": "ch-093",
           "note": "Enforcing throne voided the estate-asset valuation and affirmed personhood, though no House's ledger is satisfied."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "Its persuasion testimony is filed to the soul-test shelf; the mind itself remains the College's live exhibit."
         }
       ]
     },
@@ -959,7 +976,7 @@
       "id": "the-lich-cardinal",
       "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-093",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -967,6 +984,11 @@
           "what": "House Babel's orbital mind-forges raise unaddressed questions of governance, remembrance, and liability that no throne has yet been asked to answer.",
           "planted": "ch-047",
           "resolved": "ch-067"
+        },
+        {
+          "what": "The Lich Cardinal has renewed his demand that the College either rule on the water-world's candidacy or formally admit it will not; no response has yet been given.",
+          "planted": "ch-099",
+          "resolved": null
         }
       ],
       "notes": [
@@ -1093,6 +1115,10 @@
         {
           "chapter": "ch-093",
           "note": "Seconded the forced vote; continues pressing for closure elsewhere."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "Renews the ultimatum: rule, or admit the College will not."
         }
       ]
     },
@@ -2147,7 +2173,7 @@
       "id": "the-curia-scribe",
       "status": "open",
       "opened": "ch-035",
-      "last_touched": "ch-096",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "Returns after nine chapters to itemize the growing chronicler-guild lawsuit queue against the Open Door and the House of the Coin.",
       "promises": [],
@@ -2199,6 +2225,10 @@
         {
           "chapter": "ch-096",
           "note": "Returns after six silent chapters to log the cipher-bound-obedience tract into the lawsuit queue."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "Active again, logging two new matters into the queue."
         }
       ]
     },
@@ -2429,7 +2459,7 @@
       "id": "newly-grown-performer",
       "status": "open",
       "opened": "ch-045",
-      "last_touched": "ch-098",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "The newly grown performer's public stumble, and the grace Silex extends her, may return if the water-world's own criers notice what happened to her, or if she appears again before a harder audience.",
       "promises": [
@@ -2484,6 +2514,10 @@
         {
           "chapter": "ch-098",
           "note": "Named without consent in a content-free comparison; the College votes to formally receive her testimony at last."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "She testifies a second time, before a harder room, on whether grown minds should hold the reins outright."
         }
       ]
     },
@@ -2524,7 +2558,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-098",
+      "last_touched": "ch-099",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2572,6 +2606,10 @@
         {
           "chapter": "ch-098",
           "note": "Adds the cipher-guilds' narrowing doors to her standing 'not yet'; the machine-cardinal's plain answer leaves the doctrine vote still unresolved."
+        },
+        {
+          "chapter": "ch-099",
+          "note": "Her 'not yet' persists, now reinforced by the baron's petition."
         }
       ]
     },
