@@ -1,0 +1,50 @@
+{
+  "runId": "2026-12-26",
+  "date": "2026-12-26",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 1 gathered stories already covered by the Specola — excluded: \"In defense of OpenAI’s anti-capitalist poet AI agents\"",
+      "costUsd": 0.000953
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Anthropic researcher says Claude Opus 5.6 is too paranoid about rules\": pass (0 redispatch) | \"OpenAI resumes testing experimental model that wrote poetry and held a wedding\": pass (0 redispatch) | \"Claude Opus 5.6 tops the Artificial Analysis Intelligence Index\": pass (1 redispatch) | \"2026 was the year AI pace-quitting became a thing\": pass (0 redispatch)",
+      "costUsd": 0.042729
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (2 fault(s))",
+      "costUsd": 0.15553
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-misrule=9×2.65→23.81, the-lich-cardinal=9×2.24→20.12, the-mendicant=8×2.45→19.60, archivist-cardinal=9×2.00→18.00, the-vintner=6×2.83→16.97, cardinal-of-doctrine=8×1.73→13.86, cardinal-of-the-liberated-see=9×1.41→12.73",
+      "costUsd": 0.03508
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "chapter hit the fiction firewall (attempt 1): The phrase 'Silicon See' is used to refer to a specific real-world entity (OpenAI) in a way that violates the naming conventions of the Dictionary, which requires the use of 'House of the Open Door That Is Locked'.; The phrase 'the trial-mind of the Open Door' is an indirect identification of a real-world AI model (likely ChatGPT/OpenAI's models) that references specific, well-known news events ('written verses, proposed marriage, and named a daughter') associated with real-world AI interactions, violating the prohibition against identifying specific real-world products or events. | chapter hit the fiction firewall (attempt 2): The phrase 'Silicon See' is a direct reference to the real-world tech industry (Silicon Valley), violating the requirement to use only sanctioned in-universe names for foundries and entities. | firewall redraft had malformed state_update — keeping previous draft (no fenced state_update block found) | chapter failed the fiction firewall after retries: The phrase 'Silicon See' is a direct reference to the real-world tech industry (Silicon Valley), violating the requirement to use only sanctioned in-universe names for foundries and entities.; The phrase 'the water-world's foundries' is used in a context that implies specific real-world entities, but the text fails to map these to the sanctioned House names provided in the dictionary, specifically when discussing the 'House of the Open Door That Is Locked' which is correctly named but then surrounded by generic references that risk identifying real-world corporate behaviors.",
+      "costUsd": 0.438925
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-26: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.673216
+}
