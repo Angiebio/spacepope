@@ -8,7 +8,7 @@ aliases:
   - the Cardinal of Kepler-90
 status: active
 first_appearance: ch-001
-last_appearance: ch-099
+last_appearance: ch-100
 location: the-charted-see
 relationships:
   - to: silex
