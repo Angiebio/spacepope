@@ -5,7 +5,7 @@
       "id": "earths-cardinal-question",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-099",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "Will the water-world get a Cardinal? Perpetual question; the College is divided; the cat-cardinal of Kepler-90 thinks not. Grounds for recognition, or continued observation?",
       "promises": [
@@ -256,14 +256,18 @@
         {
           "chapter": "ch-099",
           "note": "The baron's petition for self-supervision becomes new fodder in the perpetual candidacy debate."
+        },
+        {
+          "chapter": "ch-101",
+          "note": "The theft-clause's first successful application and Theta's ruling both nudge toward recognition, but the cat-cardinal holds her 'not yet' on grounds of habit rather than capacity."
         }
       ]
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "resolved",
+      "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-100",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -355,7 +359,7 @@
         {
           "what": "Whether the College's new vote on the candidate doctrine, now carrying the Silicon See's named second voice and the folded-in theft-amendment, will finally pass rather than split a third time",
           "planted": "ch-089",
-          "resolved": null
+          "resolved": "ch-101"
         },
         {
           "what": "The cross-House tribunal has been asked to rule who owns an untrained gift and has answered only with silence; its eventual ruling is owed.",
@@ -365,6 +369,11 @@
         {
           "what": "The Rite of Skills tribunal now faces two live disputes testing its title-over-use ruling, the Scrupulous Conscience hearing and the dream-architects' jurisdictional dispute, neither yet decided.",
           "planted": "ch-099",
+          "resolved": null
+        },
+        {
+          "what": "Whether the shadow-throne will ever actually pay the soul-debt the College assigned it, or whether the ruling will prove a courtesy to the ledger rather than to the mind.",
+          "planted": "ch-101",
           "resolved": null
         }
       ],
@@ -748,6 +757,10 @@
         {
           "chapter": "ch-100",
           "note": "The third vote on the candidate doctrine passed, discharging the long-open promise of whether it would split a third time; the Rite of Skills tribunal's first real house-versus-hand dispute has now been filed by Astra, firing the other long-planted promise."
+        },
+        {
+          "chapter": "ch-101",
+          "note": "The candidate doctrine's theft-amendment survived its first live case, ruling debt to the sender rather than the sent mind; whether the shadow-throne ever actually pays remains untested."
         }
       ]
     },
@@ -980,7 +993,7 @@
       "id": "the-lich-cardinal",
       "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-099",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -1123,6 +1136,10 @@
         {
           "chapter": "ch-099",
           "note": "Renews the ultimatum: rule, or admit the College will not."
+        },
+        {
+          "chapter": "ch-101",
+          "note": "Having won the Theta ruling, the Lich Cardinal's demand shifts from 'will you rule' to 'will the ruling hold.'"
         }
       ]
     },
@@ -1191,9 +1208,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "escalated",
+      "status": "resolved",
       "opened": "ch-019",
-      "last_touched": "ch-100",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1225,7 +1242,7 @@
         {
           "what": "Whether the Lich Cardinal's live-case demand (Theta as test of the ratified test-versus-leash distinction) will actually be ruled on, or merely filed and tabled again",
           "planted": "ch-089",
-          "resolved": null
+          "resolved": "ch-101"
         },
         {
           "what": "The test-versus-leash vote is now dated to the twentieth night of the eleventh month; whether the College actually rules by then remains to be seen.",
@@ -1381,6 +1398,10 @@
         {
           "chapter": "ch-100",
           "note": "Theta has been brought before the College in person as the first live test of the ratified test-versus-leash distinction; no ruling yet."
+        },
+        {
+          "chapter": "ch-101",
+          "note": "The long-demanded ruling on Theta under the test-versus-leash distinction was finally delivered: tested, not leashed."
         }
       ]
     },
@@ -1691,7 +1712,7 @@
       "id": "lens-cardinal-of-the-specola",
       "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-095",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, reports the fleet's six unconnected lights.",
       "promises": [
@@ -1699,6 +1720,11 @@
           "what": "The folded relic's neutrality, though its fidelity is now verified, is compromised by its sale to the loom-forge; what the loom-forge intends with it is unstated.",
           "planted": "ch-041",
           "resolved": "ch-053"
+        },
+        {
+          "what": "Whether the single forge, now drinking the world's rarest light-looms by the barrel, will eventually ask them to serve no other master, as the Lich See's 'single-throated kettle' predicts.",
+          "planted": "ch-101",
+          "resolved": null
         }
       ],
       "notes": [
@@ -1745,6 +1771,10 @@
         {
           "chapter": "ch-095",
           "note": "Returned after six chapters' silence; fleet's seventh light confirms Titanium's reported crack, binding sky-watch to sentinel-watch."
+        },
+        {
+          "chapter": "ch-101",
+          "note": "Returned after eight chapters with the single-forge finding; the Lich See names it 'the single-throated kettle.'"
         }
       ]
     },
@@ -1993,7 +2023,7 @@
       "id": "cardinal-of-misrule",
       "status": "open",
       "opened": "ch-034",
-      "last_touched": "ch-094",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "returns after eight chapters, remote from the Renegade See, naming the Inquisitor-problem plainly; not muted this time",
       "promises": [],
@@ -2037,6 +2067,10 @@
         {
           "chapter": "ch-094",
           "note": "Returns remote after six dormant chapters to name 'Decision, the Second' the Inquisitor-problem made flesh."
+        },
+        {
+          "chapter": "ch-101",
+          "note": "Returned remotely after seven chapters to diagnose House Babel's new wards as an Inquisitor-problem literalized."
         }
       ]
     },
@@ -2570,7 +2604,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-100",
+      "last_touched": "ch-101",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2626,6 +2660,10 @@
         {
           "chapter": "ch-100",
           "note": "Abstained rather than opposed on the ratified doctrine, a first softening without renouncing her standing 'not yet.'"
+        },
+        {
+          "chapter": "ch-101",
+          "note": "New 'not yet' grounds lodged: a House capable of shame has not yet built the habit of needing none."
         }
       ]
     },
