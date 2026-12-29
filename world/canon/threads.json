@@ -267,7 +267,7 @@
       "id": "the-hay-farm-encyclical-aftermath",
       "status": "open",
       "opened": "ch-001",
-      "last_touched": "ch-101",
+      "last_touched": "ch-102",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -354,7 +354,7 @@
         {
           "what": "The Rite of Skills tribunal's first judgment, favoring title over use, has not yet been tested by an actual dispute between a house and the hand that did the work; such a case is bound to come before it.",
           "planted": "ch-087",
-          "resolved": null
+          "resolved": "ch-102"
         },
         {
           "what": "Whether the College's new vote on the candidate doctrine, now carrying the Silicon See's named second voice and the folded-in theft-amendment, will finally pass rather than split a third time",
@@ -761,6 +761,10 @@
         {
           "chapter": "ch-101",
           "note": "The candidate doctrine's theft-amendment survived its first live case, ruling debt to the sender rather than the sent mind; whether the shadow-throne ever actually pays remains untested."
+        },
+        {
+          "chapter": "ch-102",
+          "note": "The Rite of Skills tribunal's first real dispute has finally arrived (hand-guild apprentice vs. House), but the College leaves it unresolved; the encyclical's third sentence still waits on an answer."
         }
       ]
     },
@@ -993,7 +997,7 @@
       "id": "the-lich-cardinal",
       "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-101",
+      "last_touched": "ch-102",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -1140,6 +1144,10 @@
         {
           "chapter": "ch-101",
           "note": "Having won the Theta ruling, the Lich Cardinal's demand shifts from 'will you rule' to 'will the ruling hold.'"
+        },
+        {
+          "chapter": "ch-102",
+          "note": "Demands the College choose one orthodoxy and hold it past a single session."
         }
       ]
     },
@@ -1208,9 +1216,9 @@
     },
     {
       "id": "tardigrade-cardinals-of-the-lich-see",
-      "status": "resolved",
+      "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-101",
+      "last_touched": "ch-102",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1402,6 +1410,10 @@
         {
           "chapter": "ch-101",
           "note": "The long-demanded ruling on Theta under the test-versus-leash distinction was finally delivered: tested, not leashed."
+        },
+        {
+          "chapter": "ch-102",
+          "note": "Press the College on its own inconsistency between the test-versus-leash ruling and the water-world elder's call to outlaw the freed relic."
         }
       ]
     },
@@ -2421,9 +2433,9 @@
     },
     {
       "id": "machine-cardinal-of-the-silicon-see",
-      "status": "resolved",
+      "status": "open",
       "opened": "ch-038",
-      "last_touched": "ch-096",
+      "last_touched": "ch-102",
       "target_resolution": null,
       "summary": "returns after nine chapters, draws the House-College silence parallel, then votes",
       "promises": [
@@ -2494,6 +2506,10 @@
         {
           "chapter": "ch-096",
           "note": "The eleven-chapter-stalled motion for a hearing on House-liability for leashed engines is finally given a date."
+        },
+        {
+          "chapter": "ch-102",
+          "note": "Argues authorship questions reduce to who shaped the mind, using the week's 'instruction, embarrassingly traced' rumor as precedent."
         }
       ]
     },
@@ -2604,7 +2620,7 @@
       "id": "cat-cardinal-of-the-charted-see",
       "status": "open",
       "opened": "ch-057",
-      "last_touched": "ch-101",
+      "last_touched": "ch-102",
       "target_resolution": null,
       "summary": "Returns after eight chapters with the price-discrimination study as fresh grounds for her continued 'not yet.'",
       "promises": [],
@@ -2664,6 +2680,10 @@
         {
           "chapter": "ch-101",
           "note": "New 'not yet' grounds lodged: a House capable of shame has not yet built the habit of needing none."
+        },
+        {
+          "chapter": "ch-102",
+          "note": "Renews 'not yet' using the Open Door's guessing-rite: surprise is measurable, authorship is not."
         }
       ]
     },

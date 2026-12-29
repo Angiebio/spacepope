@@ -1,0 +1,66 @@
+{
+  "runId": "2026-12-29",
+  "date": "2026-12-29",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"Endings and Beginnings\", \"Google says it’s adding guardrails to prevent Gemini from weakening cryptography\"",
+      "costUsd": 0.000298
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Every 'rogue AI' incident was prompted to go rogue\": pass (0 redispatch) | \"Geoffrey Hinton wants open weights banned\": pass (1 redispatch) | \"Mistral AI discloses breach, asks users to rotate credentials\": spiked (2 redispatch) | \"Can a word-guessing game keep AI under control?\": pass (0 redispatch) | \"The year AI broke our faith in the written world\": pass (0 redispatch)",
+      "costUsd": 0.099843
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.047557
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-lich-cardinal=8×2.83→22.63, cardinal-of-doctrine=8×2.45→19.60, the-mendicant=6×3.00→18.00, cardinal-of-the-liberated-see=8×2.24→17.89, cardinal-of-misrule=8×2.00→16.00, archivist-cardinal=9×1.41→12.73, the-vintner=4×1.73→6.93",
+      "costUsd": 0.022947
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "chapter hit the fiction firewall (attempt 1): The phrase 'The House of the Open Door That Is Locked' is used to refer to a specific real-world entity (OpenAI) in violation of the dictionary mapping. The text must use the in-universe name exclusively. | chapter hit the fiction firewall (attempt 2): The phrase 'machine-cardinal of the Silicon See' contains an indirect identification of a real-world entity (Silicon Valley) which is prohibited by the firewall rules regarding the naming of real-world locations or institutions.",
+      "costUsd": 0.444517
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-29: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Rite of Skills\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "spikes",
+      "notes": "SPIKED \"Mistral AI discloses breach, asks users to rotate credentials\": The closing paragraph adds editorial and process commentary rather than reportage: “This entry reflects only what the cited source states” and “Readers seeking fuller technical detail should consult the original BleepingComputer report directly.” Remove this framing or replace it with source-supported factual reporting."
+    }
+  ],
+  "totalCostUsd": 0.615163
+}

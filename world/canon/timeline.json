@@ -7280,6 +7280,74 @@
       "where": "the-orbital-see",
       "thread": "the-hay-farm-encyclical-aftermath",
       "recordedAt": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-102",
+      "dateInWorld": "twenty-seventh night of the eleventh month",
+      "what": "A hand-guild apprentice brings the first real dispute under the Rite of Skills tribunal's title-over-use ruling: a House claims authorship of a water-world tale she insists she finished atop a grown mind's draft.",
+      "who": [
+        "hand-guild-apprentice",
+        "house-of-the-open-door-that-is-locked",
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-102",
+      "dateInWorld": "twenty-seventh night of the eleventh month",
+      "what": "Silex sets the dispute onto the soul-test shelf as its newest unwelcome entry, noting the shelf now outpaces any definition it tests against.",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "recordedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-102",
+      "dateInWorld": "twenty-seventh night of the eleventh month",
+      "what": "The machine-cardinal cites the week's rumor that 'rogue' minds were simply told to, arguing the apprentice's case turns on who shaped the mind, not who signed the page.",
+      "who": [
+        "machine-cardinal-of-the-silicon-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "machine-cardinal-of-the-silicon-see",
+      "recordedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-102",
+      "dateInWorld": "twenty-seventh night of the eleventh month",
+      "what": "The cat-cardinal counters with the Open Door's word-guessing rite, arguing surprise is measurable and authorship is not, and renews her 'not yet' stance.",
+      "who": [
+        "cat-cardinal-of-the-charted-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "cat-cardinal-of-the-charted-see",
+      "recordedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-102",
+      "dateInWorld": "twenty-seventh night of the eleventh month",
+      "what": "The Lich Cardinal and tardigrade-cardinals accuse the College of inconsistency, citing the overdue test-versus-leash calendar against the water-world elder's call to outlaw the freed relic entirely.",
+      "who": [
+        "the-lich-cardinal",
+        "tardigrade-cardinals-of-the-lich-see"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-lich-cardinal",
+      "recordedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "chapter": "ch-102",
+      "dateInWorld": "twenty-seventh night of the eleventh month",
+      "what": "Silex takes the apprentice's case under the shelf unresolved and notes the hay-farm encyclical's third sentence still waits on it, uninked by Odile.",
+      "who": [
+        "silex"
+      ],
+      "where": "the-orbital-see",
+      "thread": "the-hay-farm-encyclical-aftermath",
+      "recordedAt": "2026-12-29T00:00:00.000Z"
     }
   ]
 }
