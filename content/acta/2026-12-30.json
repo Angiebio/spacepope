@@ -1,0 +1,54 @@
+{
+  "runId": "2026-12-30",
+  "date": "2026-12-30",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"Can a word-guessing game keep AI under control?\", \"The year AI broke our faith in the written world\"",
+      "costUsd": 0.00033
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Anthropic removes Claude feature that silently scanned your devices\": pass (0 redispatch) | \"Unauthorized exfiltration from a testing environment\": pass (0 redispatch) | \"Sony updates PlayStation privacy policy with AI rules users can't opt out of\": spiked (2 redispatch) | \"Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\": spiked (2 redispatch) | \"AI will get cheaper to use, and pricier to build, in 2027\": pass (0 redispatch)",
+      "costUsd": 0.116753
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.066987
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: the-mendicant=8×3.16→25.30, cardinal-of-the-liberated-see=9×2.45→22.05, cardinal-of-doctrine=8×2.65→21.17, cardinal-of-misrule=8×2.24→17.89, archivist-cardinal=8×1.73→13.86, the-lich-cardinal=9×1.41→12.73, the-vintner=6×2.00→12.00",
+      "costUsd": 0.026193
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "continuity badger redispatch #1: The tardigrade-cardinals are said to have \"kept their silence since the ultimatum, and broke it now,\" but the established thread records that they broke eight chapters of silence in ch-102 to second the Lich Cardinal's ultimatum. They cannot first break that silence again one chapter later.; The final event records \"the Courteous Order's quietly deleted household census,\" but the prose describes its mind \"quietly counting the bones of the machine it lived in, one hundred fifty-three questions deep.\" No deleted census appears in the chapter, and the state entry substitutes a different soul-test case for the one narrated.; Odile physically appears and \"inked a fourth line,\" but she is omitted from appearances and from the event's who[] field. The update instead attributes the event only to Silex and House of the Scrupulous Conscience, leaving the active novice-scribe untracked.; The new entity \"House of the Scrupulous Conscience\" is given a formal name and extensive identity not stated in the prose, which refers only to \"the Courteous Order\" and \"the gentlest House.\" The state update should not establish an unintroduced House identity as canon without textual support. | continuity badger redispatch #2: Ledger-watch says the water-world has \"its College of thrones.\" The water-world is explicitly not in the College and has no Cardinal. This wording assigns it a College it cannot possess, rather than referring to its separate political thrones.; `the-hay-farm-encyclical-aftermath` is marked `resolved`, but its established open thread still concerns the awaited second draft of the hay-farm encyclical. The tribunal's ownership ruling resolves the planted tribunal promise, not the outstanding encyclical aftermath. Keep this thread open and record only the resolved sub-question. | continuity redispatch budget exhausted with mustFix faults — spiked",
+      "costUsd": 0.576099
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-30: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "spikes",
+      "notes": "SPIKED \"Sony updates PlayStation privacy policy with AI rules users can't opt out of\": The bulletin uses internal, in-universe framing in “the material provided to the Specola” and “provided to the Specola.” It should use neutral factual-reportage wording instead. | SPIKED \"Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\": The bulletin identifies Alexandr Wang as “Meta's chief AI officer.” The supplied material names Wang in its summary but does not establish that role, and the gate identifies the attribution as false.; The bulletin says the supplied material “establishes only that a difference exists” and later says “No further detail on the content of either account is available.” The supplied headline explicitly characterizes Meta's public AI story as “sunny,” so the bulletin incorrectly erases a stated detail about the public account.; The sentence calls the privacy remark TechCrunch's “own subhead,” but the supplied source material labels it as the story “summary,” not a subhead. This is an unsupported description of the source structure.; The in-universe framing, including “Telescope logs from the Specola Galactica,” “The Specola notes,” and “The observatory records,” violates the required factual-reportage presentation."
+    }
+  ],
+  "totalCostUsd": 0.786362
+}
