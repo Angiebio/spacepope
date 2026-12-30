@@ -1,0 +1,42 @@
+{
+  "runId": "2026-12-30-medtech",
+  "date": "2026-12-30",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 1 gathered stories already covered by the Specola — excluded: \"STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence\"",
+      "costUsd": 0.000192
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"How the U.S. medical school association thinks about AI\": pass (1 redispatch) | \"3 key issues to watch at the FDA in 2027\": pass (0 redispatch) | \"Why I’m so hopeful about the future of dementia\": pass (2 redispatch)",
+      "costUsd": 0.067474
+    },
+    {
+      "retries": 0,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.077716
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.03974
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Fever Every World Survives\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.185121
+}
