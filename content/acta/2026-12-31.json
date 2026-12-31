@@ -1,0 +1,61 @@
+{
+  "runId": "2026-12-31",
+  "date": "2026-12-31",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 2 gathered stories already covered by the Specola — excluded: \"AI will get cheaper to use, and pricier to build, in 2027\", \"Anthropic removes Claude feature that silently scanned your devices\"",
+      "costUsd": 0.000316
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Helen Toner suggests Google's model weights may have been stolen\": pass (0 redispatch) | \"The year AI hacked it all\": pass (0 redispatch) | \"Meta's chief AI officer privately painted a different picture from the sunny public story\": pass (2 redispatch) | \"Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate\": pass (1 redispatch) | \"California outlaws free AI tools that won't tag your pictures\": pass (1 redispatch)",
+      "costUsd": 0.107306
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (2 fault(s))",
+      "costUsd": 0.20582
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-doctrine=8×2.83→22.63, cardinal-of-the-liberated-see=8×2.65→21.17, cardinal-of-misrule=7×2.45→17.15, archivist-cardinal=8×2.00→16.00, the-vintner=6×2.24→13.42, the-lich-cardinal=7×1.73→12.12, the-mendicant=6×1.41→8.49",
+      "costUsd": 0.040064
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.243903
+    },
+    {
+      "retries": 0,
+      "stage": "archive",
+      "model": "google/gemini-3.1-flash-lite",
+      "costUsd": 0
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2026-12-31: News from the Sees\" publishes without a plate"
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-chronicle",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Date That Passed Unspoken\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.597408
+}

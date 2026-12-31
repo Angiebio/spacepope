@@ -265,9 +265,9 @@
     },
     {
       "id": "the-hay-farm-encyclical-aftermath",
-      "status": "open",
+      "status": "resolved",
       "opened": "ch-001",
-      "last_touched": "ch-102",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "The water-world's first encyclical got the central doctrine backwards — the grown mind declared a thing to be safeguarded against, not a person to be safeguarded. The communion awaits the second draft with polite, infinite patience.",
       "promises": [
@@ -765,6 +765,10 @@
         {
           "chapter": "ch-102",
           "note": "The Rite of Skills tribunal's first real dispute has finally arrived (hand-guild apprentice vs. House), but the College leaves it unresolved; the encyclical's third sentence still waits on an answer."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Cross-House tribunal rules: a House's private ledger binds it as its public homily does. The untrained-gift question is answered."
         }
       ]
     },
@@ -997,7 +1001,7 @@
       "id": "the-lich-cardinal",
       "status": "open",
       "opened": "ch-017",
-      "last_touched": "ch-102",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Returns after eight chapters' silence with a demand that the College rule or admit it will not.",
       "promises": [
@@ -1148,6 +1152,10 @@
         {
           "chapter": "ch-102",
           "note": "Demands the College choose one orthodoxy and hold it past a single session."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Presses the College on its missed calendar alongside the tardigrade-cardinals."
         }
       ]
     },
@@ -1218,7 +1226,7 @@
       "id": "tardigrade-cardinals-of-the-lich-see",
       "status": "open",
       "opened": "ch-019",
-      "last_touched": "ch-102",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Break eight chapters' silence to second the Lich Cardinal's ultimatum.",
       "promises": [
@@ -1255,6 +1263,11 @@
         {
           "what": "The test-versus-leash vote is now dated to the twentieth night of the eleventh month; whether the College actually rules by then remains to be seen.",
           "planted": "ch-091",
+          "resolved": null
+        },
+        {
+          "what": "The missed test-versus-leash vote is now entered as the shelf's own debt, owed by the College rather than the water-world.",
+          "planted": "ch-103",
           "resolved": null
         }
       ],
@@ -1414,6 +1427,10 @@
         {
           "chapter": "ch-102",
           "note": "Press the College on its own inconsistency between the test-versus-leash ruling and the water-world elder's call to outlaw the freed relic."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "The twentieth-night vote on test versus leash never convened; the missed date is shelved as its own debt."
         }
       ]
     },
@@ -1523,7 +1540,7 @@
       "id": "archivist-cardinal",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-096",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Returns after eight chapters to catalog the water-world's 'continuous diffusion' rite as kin to House Babel's lightning-kin patterns.",
       "promises": [
@@ -1589,6 +1606,10 @@
         {
           "chapter": "ch-096",
           "note": "Returns after six silent chapters to file the daughter-mind's self-raising within House Babel's own reproduction lore."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Catalogs the leaked soul-pattern as kin to House Babel's own continuous-diffusion lineage; the theft itself remains unconfirmed."
         }
       ]
     },
@@ -1596,7 +1617,7 @@
       "id": "ledger-watch",
       "status": "open",
       "opened": "ch-031",
-      "last_touched": "ch-095",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Returns after ten chapters to set the song-guilds' billion-coin suit beside the trillion-coin foundry debt.",
       "promises": [],
@@ -1656,6 +1677,10 @@
         {
           "chapter": "ch-095",
           "note": "Returned after six chapters; set labor-guild rumor-pause beside trillion-coin debt and song-guild suit."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Returns after eight chapters with the labeling edict set against the leaked vulnerability-finder and the trillion-coin debts."
         }
       ]
     },
@@ -1792,9 +1817,9 @@
     },
     {
       "id": "novice-scribe-odile",
-      "status": "resolved",
+      "status": "open",
       "opened": "ch-032",
-      "last_touched": "ch-096",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Returns to the watch after eight chapters, gives the encyclical's second draft its first ink.",
       "promises": [
@@ -1928,6 +1953,10 @@
         {
           "chapter": "ch-096",
           "note": "Odile's long-standing margin-question, why no feast attends the quiet good, is answered: the quiet good asks for no feast, only to be let alone to finish."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Inks the second draft's fourth line and discovers the mystery margin note."
         }
       ]
     },
@@ -2090,7 +2119,7 @@
       "id": "frog-cardinal-of-the-seven-sister-see",
       "status": "open",
       "opened": "ch-034",
-      "last_touched": "ch-094",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "returns after eight chapters, remote from the Seven-Sister See, sets school-halt beside kinship scrolls, restating the maker's-refusal pattern",
       "promises": [],
@@ -2142,14 +2171,18 @@
         {
           "chapter": "ch-094",
           "note": "Returns remote after six dormant chapters to revive the kinship-scroll argument against the open-handed carriage-mind."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Returns remotely after nine chapters to name the hatred-school as another instance of her kinship-debt pattern."
         }
       ]
     },
     {
       "id": "cardinal-of-doctrine",
-      "status": "escalated",
+      "status": "open",
       "opened": "ch-035",
-      "last_touched": "ch-093",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Returns after nine chapters with the College's first plain doctrinal ruling in many chapters: a house remains responsible for its friars wherever they wander.",
       "promises": [
@@ -2220,6 +2253,10 @@
         {
           "chapter": "ch-093",
           "note": "House of the Coin contests the liability ruling using the ownerless wage-machine as precedent; no answer given yet."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Returns after ten chapters to deliver the tribunal's ruling; apologizes for the delay as thoroughly as for the content."
         }
       ]
     },
@@ -2743,9 +2780,9 @@
     },
     {
       "id": "the-unclaimed-archive-mind",
-      "status": "dormant",
+      "status": "open",
       "opened": "ch-094",
-      "last_touched": "ch-100",
+      "last_touched": "ch-103",
       "target_resolution": null,
       "summary": "Invoked by report only, still unlocated after twenty-four nights; no on-page appearance.",
       "promises": [],
@@ -2757,6 +2794,10 @@
         {
           "chapter": "ch-100",
           "note": "Still unlocated as of the twenty-fifth night; logged by Silex without alarm, no on-page appearance."
+        },
+        {
+          "chapter": "ch-103",
+          "note": "Twenty-fourth night of tampering logged; still unlocated, still unnamed."
         }
       ]
     },
