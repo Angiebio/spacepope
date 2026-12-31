@@ -1,0 +1,43 @@
+{
+  "runId": "2026-12-31-medtech",
+  "date": "2026-12-31",
+  "status": "published",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: 3 key issues to watch at the FDA in 2027\", \"Opinion: How the U.S. medical school association thinks about AI\"",
+      "costUsd": 0.000175
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"The top medical advances of 2026\": pass (0 redispatch) | \"Oura refreshes registration filing months after postponing IPO\": pass (0 redispatch) | \"Moderna wins appeal in patent case against Roivant, Arbutus\": pass (2 redispatch)",
+      "costUsd": 0.059015
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (3 fault(s))",
+      "costUsd": 0.184834
+    },
+    {
+      "retries": 0,
+      "stage": "rounds",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "costUsd": 0.031865
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-rounds",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"The Chart That Was Not Enclosed\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.275889
+}
