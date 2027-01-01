@@ -1,0 +1,50 @@
+{
+  "runId": "2027-01-01",
+  "date": "2027-01-01",
+  "status": "partial",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:VentureBeat AI failed (HTTP 429) | 3 gathered stories already covered by the Specola — excluded: \"Quoting Helen Toner\", \"The AI graveyard: a running list of projects and startups that didn’t make it\", \"The year AI hacked it all\"",
+      "costUsd": 0.001328
+    },
+    {
+      "retries": 0,
+      "stage": "bulletins",
+      "model": "anthropic/claude-sonnet-5",
+      "notes": "\"Grok 5 and River-1-Base: two major model releases\": pass (0 redispatch) | \"AI is coming up with math that even experts find strange\": pass (0 redispatch) | \"Nvidia funded an explosion of AI companies — now it might leave them hanging\": pass (2 redispatch) | \"Meta's AI data center power play: energy and community impact\": pass (0 redispatch) | \"Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation\": pass (0 redispatch)",
+      "costUsd": 0.06118
+    },
+    {
+      "retries": 1,
+      "stage": "dispatch",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "pass",
+      "notes": "badger verdict: redispatch (2 fault(s))",
+      "costUsd": 0.238903
+    },
+    {
+      "retries": 0,
+      "stage": "college",
+      "notes": "adjudication: cardinal-of-misrule=9×2.65→23.81, cardinal-of-the-liberated-see=8×2.83→22.63, archivist-cardinal=8×2.24→17.89, the-mendicant=6×1.73→10.39, the-vintner=3×2.45→7.35, cardinal-of-doctrine=3×1.41→4.24, the-lich-cardinal=2×2.00→4.00",
+      "costUsd": 0.038598
+    },
+    {
+      "retries": 0,
+      "stage": "chronicle",
+      "model": "anthropic/claude-sonnet-5",
+      "verdict": "spiked",
+      "notes": "chapter hit the fiction firewall (attempt 1): The phrase 'A House that renames itself in its own charter, in October, in a clause no one was meant to read' is an indirect identification of the recent rebranding and internal charter changes of a specific real-world AI lab (OpenAI).; The phrase 'A great forge... has taken stakes in several of the very rental-houses it supplies with crystal hearts' is an indirect identification of the specific investment and partnership structure between Microsoft and various AI labs.; The phrase 'House Babel... gathered unasked words into its great index, at scale, across years, and is told now the asking would have been cheaper than what it presently owes for having skipped it' is an indirect identification of the copyright and data-scraping litigation involving Google. | chapter hit the fiction firewall (attempt 2): The phrase 'the machine-cardinal of the Silicon See' constitutes an indirect identification of the real-world region known as Silicon Valley, which is a specific, identifiable geographic and industrial entity rather than an archetype. | chapter failed the fiction firewall after retries: The text references 'the twelfth of October' as a specific date of a real-world corporate event (the renaming of xAI/Grok), which constitutes an indirect identification of a real-world entity and its specific history.",
+      "costUsd": 0.596271
+    },
+    {
+      "retries": 0,
+      "stage": "illuminate-dispatch",
+      "costUsd": 0,
+      "notes": "skipped: no FAL_KEY — \"Dispatch of 2027-01-01: News from the Sees\" publishes without a plate"
+    }
+  ],
+  "totalCostUsd": 0.936281
+}
