@@ -1,0 +1,15 @@
+{
+  "runId": "2027-01-01-medtech",
+  "date": "2027-01-01",
+  "status": "quiet-day",
+  "stages": [
+    {
+      "retries": 0,
+      "stage": "nuncio",
+      "model": "deepseek/deepseek-v4-flash",
+      "notes": "rss:FierceBiotech failed (HTTP 403) [optional] | rss:Fierce Pharma failed (HTTP 403) [optional] | 2 gathered stories already covered by the Specola — excluded: \"STAT+: The top medical advances of 2026\", \"Oura refreshes registration filing months after postponing IPO\" | only 0 viable selections — quiet day declared",
+      "costUsd": 0.000594
+    }
+  ],
+  "totalCostUsd": 0.000594
+}
